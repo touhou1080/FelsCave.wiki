@@ -5,12 +5,11 @@
 # Sprint 2
 1. The first step of model optimization.
 2. Unity prototype created.
-3. Workflow established.
 
 # Sprint 3
 1. Generate multiple versions of the models (low/medium/high resolution).
 2. Test visualization and ensure proper level-of-detail transitions.
-3. Document the workflow for creating and managing multi-resolution models.
+3. Workflow established.
 
 # Sprint 4
 1. Implement basic Unity frontend interaction features.
