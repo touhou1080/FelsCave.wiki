@@ -15,11 +15,11 @@
 1. Implement basic Unity frontend interaction features.
 2. Integrate backend functions required for interaction.
 3. Test and debug Unity integration.
+
 # Sprint 5
-1. Import multi-resolution models into Unity.
-2. Test performance and optimize Unity settings.
+1. Build Unity project for WebGL.
+2. Deploy demo to the web server.
 
 # Sprint 6
-1.Build Unity project for WebGL.
-2.Deploy demo to the web server.
-3.Conduct user testing and final documentation.
+1. Test performance and optimize Unity settings.
+2. Conduct user testing and final documentation.
