@@ -8,7 +8,7 @@
 
 # Sprint 3
 1. Generate multiple versions of the models (low/medium/high resolution).
-2. Test visualization and ensure proper level-of-detail transitions.
+2. Unity Integration.
 3. Workflow established.
 
 # Sprint 4
