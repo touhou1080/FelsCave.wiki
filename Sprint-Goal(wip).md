@@ -1,6 +1,7 @@
 # Sprint 1
-1. Complete technical validation, documentation, and the study of theories and tools.
-2. Start model optimization.
+1. Complete documentation, and the study of theories and tools.
+2. Technical validation: start 3d reconstruction.(Try various photogrammetry softwares)
+3. Start model optimization.
 
 # Sprint 2
 1. Finish the first step of model optimization.
