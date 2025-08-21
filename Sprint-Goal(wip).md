@@ -5,7 +5,7 @@
 # Sprint 2
 1. The first step of model optimization.
 2. Unity prototype created.
-3. Workflow established.
+3. Get the entire pipeline running.
 
 # Sprint 3
 1. Generate multiple versions of the models (low/medium/high resolution).
