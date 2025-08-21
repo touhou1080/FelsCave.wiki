@@ -1,9 +1,9 @@
 # Sprint 1 Week 1
-1.Confirm the first semester tasks and the first Sprint tasks with the stakeholder.
+1. Confirm the first semester tasks and the first Sprint tasks with the stakeholder.
 
-2.Confirm the technologies and repository to be used.
+2. Confirm the technologies and repository to be used.
 
-3.Set up the agile development tech stack, PBI, and documentation.
+3. Set up the agile development tech stack, PBI, and documentation.
 
 # Sprint 1 Week 2
 1. Check the work last week;
