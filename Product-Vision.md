@@ -8,7 +8,6 @@
 **UNLIKE** relying on fragile, inaccessible physical sites  
 **OUR PRODUCT** provides a permanent, easily accessible, and community-driven preservation of this shared cultural treasure.  
 
----
 # For Researchers
 
 **FOR** researchers  
@@ -18,7 +17,6 @@
 **UNLIKE** traditional methods limited by geography, safety, or image quality  
 **OUR PRODUCT** delivers a scientifically reliable and interactive research resource available anytime, anywhere.  
 
----
 # For Tourists
 
 **FOR** tourists  
