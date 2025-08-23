@@ -4,7 +4,9 @@ Meeting minutes:
 
 ## Objectives:
 Define the Project and Sprint 1-3 Goal and break it into executable tasks.
+
 Complete the documentation of the Sprint1 (e.g.,Personas and Scenarios,PBIs).
+
 prepare hot to run an end-to-end prototype: photos → 3D model → interactive scene → run the scen on the website.
 
 ## Process & Governance
