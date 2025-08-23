@@ -25,8 +25,8 @@ User story:
 Persona and scenario:
 [Persona and scenario](https://github.com/touhou1080/FelsCave/wiki/Persona-and-scenario(wip))
 
-Product backlog(PBI):
-[Product backlog(PBI)]()
+Product-Backlog-Item(PBI):
+[Product-Backlog-Item(PBI)](https://github.com/touhou1080/FelsCave/wiki/Product-Backlog-Item-(PBI))
 
 Sprint 1 Retrospective:
 [Sprint 1 Retrospective](https://github.com/touhou1080/FelsCave/wiki/Sprint-1-Retrospective)
