@@ -2,6 +2,10 @@ Meeting minutes:
 
 # Meeting Minutes — Fels Cave Exp (8/21)
 
+Host of the meeting: Xinyu Yang <Xinyu.Yang2@anu.edu.au>;
+
+Attendee: Yuxi Liu <Yuxi.Liu@anu.edu.au>; Dongkai Wang <Dongkai.Wang@anu.edu.au>; Jianing Liu <Jianing.Liu@anu.edu.au>; Zhongwei Zhang <Zhongwei.Zhang@anu.edu.au>; Yam Lau <Yam.Lau@anu.edu.au>
+
 ## Objectives:
 Define the Project and Sprint 1-3 Goal and break it into executable tasks.
 
