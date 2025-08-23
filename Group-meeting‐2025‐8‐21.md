@@ -25,7 +25,15 @@ Standardize result storage (model/texture/scripts/docs).
 
 User stories →Persona and scenario →User Scenarios → PBIs → prioritization decisions →issues for group members.
 
-## Sprint 1 (Prototype: run the whole workflow)
+## Sprint 1 (Test the photometric software and make the project plan)
+
+test different photometric software(Agisoft Metashape, RealityCapture,Meshroom ,COLMAP, and 3DF Zephyr)
+
+understand the requirements of the stakeholder
+
+make the project plan
+
+## Sprint 2 (Prototype: run the whole workflow)
 
 3D model refinement.
 
@@ -45,7 +53,7 @@ Deploy the 3D scene on the site (WebGL/embed).
 
 Post-deploy tests.
 
-## Sprint 2 (Refinement & demo-ready)
+## Sprint 3 (Refinement & demo-ready)
 
 Refinement
 
