@@ -23,7 +23,7 @@ Standardize result storage (model/texture/scripts/docs).
 
 ### Workflow
 
-User Scenarios → PBIs → prioritization decisions →issues for group members.
+User stories →Persona and scenario →User Scenarios → PBIs → prioritization decisions →issues for group members.
 
 ## Sprint 1 (Prototype: run the whole workflow)
 
