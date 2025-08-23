@@ -27,13 +27,13 @@ Standardize result storage (model/texture/scripts/docs).
 
 User Scenarios → PBIs → prioritization decisions →issues for group members.
 
-Sprint 1 (Prototype: run the whole workflow)
+## Sprint 1 (Prototype: run the whole workflow)
 
 3D model refinement.
 
 Run full pipeline: CR2 → TIFF/JPG → alignment → dense → mesh → texture.
 
-Import into Unity/Unreal; build a walkable scene.
+Import into Unity; build a walkable scene.
 
 Basic interactions (NPC/things).
 
@@ -47,7 +47,7 @@ Deploy the 3D scene on the site (WebGL/embed).
 
 Post-deploy tests.
 
-Sprint 2 (Refinement & demo-ready)
+## Sprint 2 (Refinement & demo-ready)
 
 Refinement
 
@@ -69,7 +69,7 @@ Level design (Unity).
 
 Testing (functional + performance).
 
-Key Risks
+## Key Risks
 
 Quality/consistency of external 3D models (fallback: self-reconstruction).
 
