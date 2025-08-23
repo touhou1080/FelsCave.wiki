@@ -14,7 +14,7 @@ Scrum roles:
 [Scrum roles](https://github.com/touhou1080/FelsCave/wiki/Scrum-roles)
 
 Milestone:
-[Milestone](https://github.com/touhou1080/FelsCave/wiki/Milestone(wip))
+[Milestone](https://github.com/touhou1080/FelsCave/wiki/Milestone)
 
 Product Vision:
 [Product Vision](https://github.com/touhou1080/FelsCave/wiki/Product-Vision)
