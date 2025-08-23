@@ -20,7 +20,7 @@ Product Vision:
 [Product Vision](https://github.com/touhou1080/FelsCave/wiki/Product-Vision)
 
 Sprint Goal:
-[Sprint Goal](https://github.com/touhou1080/FelsCave/wiki/Sprint-Goal(wip))
+[Sprint Goal](https://github.com/touhou1080/FelsCave/wiki/Sprint-Goal)
 
 Increment:
 [Increment- plan](https://github.com/touhou1080/FelsCave/wiki/Increment--%E2%80%90plan)
