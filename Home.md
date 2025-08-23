@@ -28,8 +28,8 @@ Increment:
 User story:
 [User story](https://github.com/touhou1080/FelsCave/wiki/User-story)
 
-Persona and scenario:
-[Persona and scenario](https://github.com/touhou1080/FelsCave/wiki/Persona-and-scenario(wip))
+Personas and scenarios:
+[Personas and scenarios](https://github.com/touhou1080/FelsCave/wiki/Personas-and-scenarios)
 
 Product-Backlog-Item(PBI) And Prioritization decisions During Sprint 1-3:
 [Product-Backlog-Item(PBI) And Prioritization decisions During Sprint 1-3](https://github.com/touhou1080/FelsCave/wiki/Product%E2%80%90Backlog%E2%80%90Item(PBI)-And-Prioritization-decisions-During-Sprint-1%E2%80%903)
