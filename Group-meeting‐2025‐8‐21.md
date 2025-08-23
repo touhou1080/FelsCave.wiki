@@ -1,8 +1,4 @@
 Meeting minutes:
-![3243bcea6cfa48dc119fb39962cee212](https://github.com/user-attachments/assets/ddfe1c21-ba01-43ca-9297-bda07be830d3)
-![60708f6e0bb2c404ef238d8da1a8148d](https://github.com/user-attachments/assets/bf385a3c-fc19-4f5c-b552-10f26ec9f818)
-
-
 
 # Meeting Minutes — Fels Cave Exp (8/21)
 
@@ -76,3 +72,11 @@ Quality/consistency of external 3D models (fallback: self-reconstruction).
 Performance bottlenecks (WebGL, laptop GPU, large textures).
 
 Result storage & permissions (need a single, backed-up location).
+
+## Meeting pictures:
+![3243bcea6cfa48dc119fb39962cee212](https://github.com/user-attachments/assets/ddfe1c21-ba01-43ca-9297-bda07be830d3)
+![60708f6e0bb2c404ef238d8da1a8148d](https://github.com/user-attachments/assets/bf385a3c-fc19-4f5c-b552-10f26ec9f818)
+
+
+
+
