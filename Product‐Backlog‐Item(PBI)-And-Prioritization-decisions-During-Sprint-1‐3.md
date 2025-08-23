@@ -1,4 +1,4 @@
-# Product Backlog (PBIs by Sprint)
+# Product Backlog (PBIs by Sprint, prioritized for implementation)
 
 ---
 
