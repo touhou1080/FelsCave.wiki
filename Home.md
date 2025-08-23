@@ -8,7 +8,7 @@ Stakeholder meetings:
 [Stakeholder-meeting-minute-Sprint 1](https://github.com/touhou1080/FelsCave/wiki/Client-meeting-minute)
 
 Group meetings:
-[Group meetings-Sprint 1]()
+[Group meetings-Sprint 1](https://github.com/touhou1080/FelsCave/wiki/Group-meeting%E2%80%902025-8-21)
 
 Milestone:
 [Milestone](https://github.com/touhou1080/FelsCave/wiki/Milestone(wip))
@@ -19,11 +19,14 @@ Product Vision:
 Sprint Goal:
 [Sprint Goal](https://github.com/touhou1080/FelsCave/wiki/Sprint-Goal(wip))
 
+User story:
+[User story](https://github.com/touhou1080/FelsCave/wiki/User-story(wip))
+
 Persona and scenario:
 [Persona and scenario](https://github.com/touhou1080/FelsCave/wiki/Persona-and-scenario(wip))
 
-User story:
-[User story](https://github.com/touhou1080/FelsCave/wiki/User-story(wip))
+Product backlog(PBI):
+[Product backlog(PBI)]()
 
 Sprint 1 Retrospective:
 [Sprint 1 Retrospective](https://github.com/touhou1080/FelsCave/wiki/Sprint-1-Retrospective)
