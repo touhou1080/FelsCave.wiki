@@ -38,7 +38,7 @@ Sprint 1 Retrospective:
 [Sprint 1 Retrospective](https://github.com/touhou1080/FelsCave/wiki/Sprint-1-Retrospective)
 
 Risks:
-[Risks](https://github.com/touhou1080/FelsCave/wiki/Risks(wip))
+[Risks](https://github.com/touhou1080/FelsCave/wiki/Risks)
 
 Requirements and constraints:
 [Requirements and constraints](https://github.com/touhou1080/FelsCave/wiki/Rquirements-and-constraints)
