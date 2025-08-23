@@ -13,8 +13,11 @@ Group meetings:
 Scrum roles:
 [Scrum roles](https://github.com/touhou1080/FelsCave/wiki/Scrum-roles)
 
-Milestone:
-[Milestone](https://github.com/touhou1080/FelsCave/wiki/Milestone)
+User story:
+[User story](https://github.com/touhou1080/FelsCave/wiki/User-story)
+
+Personas and scenarios:
+[Personas and scenarios](https://github.com/touhou1080/FelsCave/wiki/Personas-and-scenarios)
 
 Product Vision:
 [Product Vision](https://github.com/touhou1080/FelsCave/wiki/Product-Vision)
@@ -22,14 +25,11 @@ Product Vision:
 Sprint Goal:
 [Sprint Goal](https://github.com/touhou1080/FelsCave/wiki/Sprint-Goal)
 
+Milestone:
+[Milestone](https://github.com/touhou1080/FelsCave/wiki/Milestone)
+
 Increment:
 [Increment- plan](https://github.com/touhou1080/FelsCave/wiki/Increment--%E2%80%90plan)
-
-User story:
-[User story](https://github.com/touhou1080/FelsCave/wiki/User-story)
-
-Personas and scenarios:
-[Personas and scenarios](https://github.com/touhou1080/FelsCave/wiki/Personas-and-scenarios)
 
 Product-Backlog-Item(PBI) And Prioritization decisions During Sprint 1-3:
 [Product-Backlog-Item(PBI) And Prioritization decisions During Sprint 1-3](https://github.com/touhou1080/FelsCave/wiki/Product%E2%80%90Backlog%E2%80%90Item(PBI)-And-Prioritization-decisions-During-Sprint-1%E2%80%903)
