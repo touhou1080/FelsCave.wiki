@@ -7,18 +7,18 @@
 - Gained new knowledge related to GitHub and make some documents. 
 - Learned to use Agisoft Metashape for 3D model reconstruction  
 ### Yuxi Liu:
--got familiar with group members
--learned how to generate 3D models
--made plans for following stage
+- got familiar with group members
+- learned how to generate 3D models
+- made plans for following stage
 
 ## What didn’t go well
 ### Xinyu Yang:
 - Did not have enough time to make the project plan as detailed and thorough as expected  
 ### Yuxi Liu:
--not deep enough into programming and technical skills
+- not deep enough into programming and technical skills
 
 ## Improvements for next Sprint
 ### Xinyu Yang:
 - Refine and optimize the project plan to make it more comprehensive and detailed  
 ### Yuxi Liu:
--begin delving into more complicated techniques.
+- begin delving into more complicated techniques.
