@@ -37,6 +37,9 @@ Product-Backlog-Item(PBI) And Prioritization decisions During Sprint 1-3:
 Sprint 1 Retrospective:
 [Sprint 1 Retrospective](https://github.com/touhou1080/FelsCave/wiki/Sprint-1-Retrospective)
 
+Individual reflection:
+[Individual reflection](https://github.com/touhou1080/FelsCave/wiki/Individual-reflection)
+
 Risks and methods:
 [Risks and methods](https://github.com/touhou1080/FelsCave/wiki/Risks-and-methods)
 
