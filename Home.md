@@ -11,7 +11,7 @@ Group meetings:
 [Group meetings-Sprint 1](https://github.com/touhou1080/FelsCave/wiki/Group-meeting%E2%80%902025%E2%80%908%E2%80%9021)
 
 Scrum roles:
-[Scrum roles]()
+[Scrum roles](https://github.com/touhou1080/FelsCave/wiki/Scrum-roles)
 
 Milestone:
 [Milestone](https://github.com/touhou1080/FelsCave/wiki/Milestone(wip))
