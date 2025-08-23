@@ -7,6 +7,9 @@ Tutor meetings:
 Stakeholder meetings:
 [Stakeholder-meeting-minute-Sprint 1](https://github.com/touhou1080/FelsCave/wiki/Client-meeting-minute)
 
+Group meetings:
+[Group meetings-Sprint 1]()
+
 Milestone:
 [Milestone](https://github.com/touhou1080/FelsCave/wiki/Milestone(wip))
 
