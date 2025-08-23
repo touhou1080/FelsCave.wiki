@@ -1,4 +1,3 @@
-Meeting minutes:
 
 # Meeting Minutes — Fels Cave Exp (8/21)
 
