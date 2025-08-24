@@ -10,15 +10,21 @@
 - got familiar with group members
 - learned how to generate 3D models
 - made plans for following stage
-
+### Zhongwei Zhang:
+- Became familiar with photogrammetry software and its key functions.
+- Assigning tasks with group members for the upcoming sprint.
 ## What didn’t go well
 ### Xinyu Yang:
 - Did not have enough time to make the project plan as detailed and thorough as expected  
 ### Yuxi Liu:
 - not deep enough into programming and technical skills
+### Zhongwei Zhang:
+- Spent too much time resolving disk and hardware issues during the 3D model generation process.
 
 ## Improvements for next Sprint
 ### Xinyu Yang:
 - Refine and optimize the project plan to make it more comprehensive and detailed  
 ### Yuxi Liu:
 - begin delving into more complicated techniques.
+### Zhongwei Zhang:
+- Carefully checking the software guidebook or documentation before starting work to avoid unnecessary mistakes and delays.
