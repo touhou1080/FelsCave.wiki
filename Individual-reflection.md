@@ -13,6 +13,10 @@
 ### Zhongwei Zhang:
 - Became familiar with photogrammetry software and its key functions.
 - Assigning tasks with group members for the upcoming sprint.
+### Yam Lau:
+- get familiar with photogrammetry software and their mechanism.
+- had deep understanding of the fels cave history and background.
+- we had talked about the essential stuff, like what kind of technics we are going to use for the whole project. 
 ## What didn’t go well
 ### Xinyu Yang:
 - Did not have enough time to make the project plan as detailed and thorough as expected  
@@ -20,7 +24,8 @@
 - not deep enough into programming and technical skills
 ### Zhongwei Zhang:
 - Spent too much time resolving disk and hardware issues during the 3D model generation process.
-
+### Yam Lau:
+- didnt have well device for modelling. 
 ## Improvements for next Sprint
 ### Xinyu Yang:
 - Refine and optimize the project plan to make it more comprehensive and detailed  
@@ -28,3 +33,5 @@
 - begin delving into more complicated techniques.
 ### Zhongwei Zhang:
 - Carefully checking the software guidebook or documentation before starting work to avoid unnecessary mistakes and delays.
+### Yam Lau:
+- In 28/8, our clients would give us the built model to us and we asked for the device
