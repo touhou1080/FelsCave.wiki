@@ -26,6 +26,10 @@
 - Study how to generate 3d model by photogrammetry (RealityScan)
 - Study the background and geography of Fels Cave
 - Build the Agile document in gihub
+### Dongkai Wang
+- Learned the basic concepts and knowledge of 3d reconstruction.
+- Got more understanding about software engineering.
+- Improved the ability of communication.
 ## What didn’t go well
 ### Xinyu Yang:
 - Did not have enough time to make the project plan as detailed and thorough as expected  
@@ -40,6 +44,8 @@
 ### Hongyue Yu:
 - Can't generate the whole model of cave since the limitaiton of decive.
 - 
+### Dognkai Wang
+- Didn't synchronize my results with teammates in time.
 ## Improvements for next Sprint
 ### Xinyu Yang:
 - Refine and optimize the project plan to make it more comprehensive and detailed  
@@ -55,3 +61,5 @@
 ### Hongyue Yu
 - Communicate with stakeholder more frequently to determine the next step's task
 - Start the optimization of model, make sure it can run in website early.
+### Dongkai Wang
+- Actively communicate with teammates.
