@@ -7,14 +7,12 @@ Technical Skills: Familiar with mobile devices and web browsing
 Needs: Wants to learn about the cave’s history and murals, enjoys immersive experiences
 
 ### Scenario1:
-While browsing a cultural heritage website at home, David notices a link to the virtual cave experience. Curious, he opens the platform on his mobile phone. After a short loading screen, the 3D cave model appears, allowing him to rotate, move, and zoom in using a virtual controller.
+At home, David discovers the cultural heritage website and taps a banner: “Explore the Cave—3D tour available at the museum while the site is closed due to earthquakes.”
+On his phone, he browses a clean overview: the cave’s history, conservation timeline, and a curated photo gallery with zoomable, high-resolution stills from the photogrammetry model. Short micro-videos introduce key murals and the archaeological context. David saves a museum pass QR from the site that promises a richer, interactive 3D experience in person.
 
-As David steps into the virtual environment, an NPC guide—designed as a local historian—greets him and provides short introductions about the cave’s history. The NPC suggests exploration paths and highlights key mural areas. When David approaches a mural, he sees it glowing subtly. By tapping it, a popup appears with historical context, high-resolution mural images, and sometimes a short voice-over narrated by the NPC.
+A few days later, David visits the museum. Scanning his QR at the 3D tour kiosk, the immersive experience loads instantly on a large display (and can hand off to his mobile via local Wi-Fi). A friendly NPC guide—a local historian—greets him and outlines recommended paths. As David navigates the virtual cave with the controller, highlighted murals softly glow. Tapping a hotspot opens info cards with concise history, high-res mural crops, and an optional voice-over by the NPC.
 
-To make the experience more engaging, the platform includes puzzle-like interactions: for example, aligning fragments of a faded mural on a virtual screen to reveal its original artwork, or answering a short quiz to unlock additional historical content.
-
-David spends several minutes exploring, solving these mini-challenges, and learning more about the cave’s heritage. Excited by the interactive and game-like elements, he shares the link with friends on social media, impressed by how real and immersive the cave feels despite being inaccessible in reality.
-
+To deepen engagement, the kiosk includes mini-challenges: aligning fragments of a faded mural to reconstruct its original composition, or answering a quick quiz that unlocks bonus commentary. Lighting controls (headlamp/ambient) help David see fine details without glare. When he’s done, he exports a postcard screenshot of his favorite viewpoint; the kiosk prints a small keepsake and sends a sharable link to his phone. David leaves satisfied—he couldn’t enter the cave physically, but he gained a rich, respectful understanding of its heritage.
 ### Persona 2: Scholar / Archaeological Researcher —— Dr. Chen
 
 Age: 35–60
