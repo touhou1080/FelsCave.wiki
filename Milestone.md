@@ -1,6 +1,6 @@
-M1: Basic 3D model completed
+M1: 
 
-M2: Model simplification and optimization finished
+M2: Basic 3D model completed，Model simplification and optimization finished，run through the whole process
 
 M3: Multi-resolution viewing models (low/medium/high) implemented
 
