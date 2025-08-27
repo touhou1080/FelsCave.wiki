@@ -9,7 +9,7 @@ Method: The Technician of the stakeholder said that the dataset is good enough, 
 Method: The stakeholder can provide us a built 3D model. We will verify this model. 
 
 4.Unity WebGL exhibits performance constraints on mobile devices, leading to potential lag or poor user experience.  
-Method: We will run through the whole workflow in the Spring3 to test the perfomance.
+Method: We will run through the whole workflow in the Spring2 to test the perfomance.
 
 5.The current model size is too large, potentially causing issues with importing into Blender or Maya and making further modifications challenging. 
 Method: We will run through the whole workflow in the Spring3 to test. 
