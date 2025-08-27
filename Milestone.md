@@ -1,11 +1,14 @@
-M1: 
 
-M2: Basic 3D model completed，Model simplification and optimization finished，run through the whole process
 
-M3: Multi-resolution viewing models (low/medium/high) implemented
+M1 | start & plan: Project plan and relavant documents, private repo ready; sample reconstruction validated by using different software.
 
-M4: Unity interaction features integrated (frontend and backend)
+M2 | 3D Model v1 & Workflow: 3D model build; 3D model refinement; run the whole workflow; build the prototype on UI,backend 
 
-M5: Multiple model resolutions integrated into Unity
+M3 | build basic scenery : Use the game engine-unity to build an basic scene based on the 3D model 
 
-M6: WebGL demo deployed
+M4 | Interaction Layer: NPC/things interact Some interesting games integrated in the game model do some tests 
+
+M5 | build WebGL: WebGL demo deployed; do some docs and functional tests.
+
+M6 | Performance & Integration: Unity integrates; do integration tests.
+
