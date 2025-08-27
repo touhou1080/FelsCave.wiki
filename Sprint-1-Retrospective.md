@@ -10,6 +10,7 @@ Communicate with stakeholder to speed up development.(get a existed 3D model to 
 
 # Improvements for next Sprint
 - Let the teamwork get closer.
+- Refine the 3D model and run through the whole process
 
 
 
