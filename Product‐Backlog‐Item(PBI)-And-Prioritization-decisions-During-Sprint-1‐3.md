@@ -1,3 +1,29 @@
+# Product Backlog
+
+**Legend:** RFI:Ready for implementation · RFR:Ready for refinement · RFC:Ready for consideration
+
+| ID | Title | Sprint | Phase | Status | Prio | SP | Deps |
+|---|---|---:|:--:|:--:|:--:|--:|--|
+| PBI-01 | Evaluate photogrammetry software | 1 | S1 | RFI | High | 5 | — |
+| PBI-02 | Stakeholder interviews & needs | 1 | S1 | RFI | High | 3 | — |
+| PBI-03 | Project plan (milestones/risks) | 1 | S1 | RFI | High | 3 | PBI-02 |
+| PBI-04 | Clean & fix initial 3D models | 2 | S2 | RFI | High | 5 | PBI-01 |
+| PBI-05 | Full pipeline CR2→mesh→texture | 2 | S2 | RFI | High | 8 | PBI-01 |
+| PBI-06 | Unity walkable scene | 2 | S2 | RFI | High | 5 | PBI-04,PBI-05 |
+| PBI-07 | Basic interaction (hover/click/NPC) | 2 | S2 | RFI | Med | 3 | PBI-06 |
+| PBI-08 | Mini-game integration | 2 | S2 | RFR | Med | 5 | PBI-06,PBI-07 |
+| PBI-09 | Basic usability/perf test | 2 | S2 | RFI | High | 3 | PBI-06–08 |
+| PBI-10 | Web page & WebGL deploy | 2 | S2 | RFI | High | 5 | PBI-06 |
+| PBI-11 | Post-deploy checks | 2 | S2 | RFI | Med | 2 | PBI-10 |
+| PBI-12 | 3D model polish | 3 | S3 | RFI | High | 5 | PBI-04,PBI-05 |
+| PBI-13 | Re-run workflow & publish | 3 | S3 | RFI | High | 3 | PBI-12,PBI-10 |
+| PBI-14 | Prototype VI/backend test | 3 | S3 | RFR | Med | 5 | PBI-10,PBI-06 |
+| PBI-15 | Risk fallback: reconstruction | 3 | S3 | RFC | Med | 5 | — |
+| PBI-16 | Multi-LOD export (L/M/H) | 3 | S3 | RFI | High | 5 | PBI-12 |
+| PBI-17 | Unity perf benchmarks | 3 | S3 | RFI | High | 3 | PBI-06,PBI-16 |
+| PBI-18 | Level design polish | 3 | S3 | RFI | Med | 5 | PBI-06 |
+| PBI-19 | E2E functional/perf acceptance | 3 | S3 | RFI | High | 8 | PBI-13,16–18 |
+
 
 
 ## Sprint 1 — Test photogrammetry software & project planning  
@@ -96,29 +122,5 @@
 
 
 
-# Product Backlog
 
-**Legend:** RFI:Ready for implementation · RFR:Ready for refinement · RFC:Ready for consideration
-
-| ID | Title | Sprint | Phase | Status | Prio | SP | Deps |
-|---|---|---:|:--:|:--:|:--:|--:|--|
-| PBI-01 | Evaluate photogrammetry software | 1 | S1 | RFI | High | 5 | — |
-| PBI-02 | Stakeholder interviews & needs | 1 | S1 | RFI | High | 3 | — |
-| PBI-03 | Project plan (milestones/risks) | 1 | S1 | RFI | High | 3 | PBI-02 |
-| PBI-04 | Clean & fix initial 3D models | 2 | S2 | RFI | High | 5 | PBI-01 |
-| PBI-05 | Full pipeline CR2→mesh→texture | 2 | S2 | RFI | High | 8 | PBI-01 |
-| PBI-06 | Unity walkable scene | 2 | S2 | RFI | High | 5 | PBI-04,PBI-05 |
-| PBI-07 | Basic interaction (hover/click/NPC) | 2 | S2 | RFI | Med | 3 | PBI-06 |
-| PBI-08 | Mini-game integration | 2 | S2 | RFR | Med | 5 | PBI-06,PBI-07 |
-| PBI-09 | Basic usability/perf test | 2 | S2 | RFI | High | 3 | PBI-06–08 |
-| PBI-10 | Web page & WebGL deploy | 2 | S2 | RFI | High | 5 | PBI-06 |
-| PBI-11 | Post-deploy checks | 2 | S2 | RFI | Med | 2 | PBI-10 |
-| PBI-12 | 3D model polish | 3 | S3 | RFI | High | 5 | PBI-04,PBI-05 |
-| PBI-13 | Re-run workflow & publish | 3 | S3 | RFI | High | 3 | PBI-12,PBI-10 |
-| PBI-14 | Prototype VI/backend test | 3 | S3 | RFR | Med | 5 | PBI-10,PBI-06 |
-| PBI-15 | Risk fallback: reconstruction | 3 | S3 | RFC | Med | 5 | — |
-| PBI-16 | Multi-LOD export (L/M/H) | 3 | S3 | RFI | High | 5 | PBI-12 |
-| PBI-17 | Unity perf benchmarks | 3 | S3 | RFI | High | 3 | PBI-06,PBI-16 |
-| PBI-18 | Level design polish | 3 | S3 | RFI | Med | 5 | PBI-06 |
-| PBI-19 | E2E functional/perf acceptance | 3 | S3 | RFI | High | 8 | PBI-13,16–18 |
 
