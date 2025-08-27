@@ -96,13 +96,12 @@
 
 
 
-# Product Backlog
-
-**Legend:** ✅ Ready for implementation · 🔧 Ready for refinement · 💡 Ready for consideration
-
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>
+<!--StartFragment--><h1 data-start="86" data-end="103">Product Backlog</h1>
+<p data-start="105" data-end="235"><strong data-start="105" data-end="116">Legend:</strong> ✅ Ready for implementation · 🔧 Ready for refinement · 💡 Ready for consideration<br data-start="198" data-end="201">
+<strong data-start="201" data-end="213">Sprints:</strong> 🟩 S1 · 🟨 S2 · 🟦 S3</p>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="_tableWrapper_1rjym_13 group flex w-fit flex-col-reverse">
 ID | Title | Sprint | Phase | Status | Prio | SP | Deps
 -- | -- | -- | -- | -- | -- | -- | --
 PBI-01 | Evaluate photogrammetry software | 1 | 🟩 S1 | ✅ | High | 5 | —
@@ -125,7 +124,7 @@ PBI-17 | Unity perf benchmarks | 3 | 🟦 S3 | ✅ | High | 3 | PBI-06,PBI-16
 PBI-18 | Level design polish | 3 | 🟦 S3 | ✅ | Med | 5 | PBI-06
 PBI-19 | E2E functional/perf acceptance | 3 | 🟦 S3 | ✅ | High | 8 | PBI-13,16–18
 
-</body></html><!--EndFragment-->
+</div></div><!--EndFragment-->
 </body>
 </html>
 
