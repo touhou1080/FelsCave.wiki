@@ -96,35 +96,29 @@
 
 
 
-<html>
-<body>
-<!--StartFragment--><h1 data-start="86" data-end="103">Product Backlog</h1>
-<p data-start="105" data-end="235"><strong data-start="105" data-end="116">Legend:</strong> ✅ Ready for implementation · 🔧 Ready for refinement · 💡 Ready for consideration<br data-start="198" data-end="201">
-<strong data-start="201" data-end="213">Sprints:</strong> 🟩 S1 · 🟨 S2 · 🟦 S3</p>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="_tableWrapper_1rjym_13 group flex w-fit flex-col-reverse">
-ID | Title | Sprint | Phase | Status | Prio | SP | Deps
--- | -- | -- | -- | -- | -- | -- | --
-PBI-01 | Evaluate photogrammetry software | 1 | 🟩 S1 | ✅ | High | 5 | —
-PBI-02 | Stakeholder interviews & needs | 1 | 🟩 S1 | ✅ | High | 3 | —
-PBI-03 | Project plan (milestones/risks) | 1 | 🟩 S1 | ✅ | High | 3 | PBI-02
-PBI-04 | Clean & fix initial 3D models | 2 | 🟨 S2 | ✅ | High | 5 | PBI-01
-PBI-05 | Full pipeline CR2→mesh→texture | 2 | 🟨 S2 | ✅ | High | 8 | PBI-01
-PBI-06 | Unity walkable scene | 2 | 🟨 S2 | ✅ | High | 5 | PBI-04,PBI-05
-PBI-07 | Basic interaction (hover/click/NPC) | 2 | 🟨 S2 | ✅ | Med | 3 | PBI-06
-PBI-08 | Mini-game integration | 2 | 🟨 S2 | 🔧 | Med | 5 | PBI-06,PBI-07
-PBI-09 | Basic usability/perf test | 2 | 🟨 S2 | ✅ | High | 3 | PBI-06–08
-PBI-10 | Web page & WebGL deploy | 2 | 🟨 S2 | ✅ | High | 5 | PBI-06
-PBI-11 | Post-deploy checks | 2 | 🟨 S2 | ✅ | Med | 2 | PBI-10
-PBI-12 | 3D model polish | 3 | 🟦 S3 | ✅ | High | 5 | PBI-04,PBI-05
-PBI-13 | Re-run workflow & publish | 3 | 🟦 S3 | ✅ | High | 3 | PBI-12,PBI-10
-PBI-14 | Prototype VI/backend test | 3 | 🟦 S3 | 🔧 | Med | 5 | PBI-10,PBI-06
-PBI-15 | Risk fallback: reconstruction | 3 | 🟦 S3 | 💡 | Med | 5 | —
-PBI-16 | Multi-LOD export (L/M/H) | 3 | 🟦 S3 | ✅ | High | 5 | PBI-12
-PBI-17 | Unity perf benchmarks | 3 | 🟦 S3 | ✅ | High | 3 | PBI-06,PBI-16
-PBI-18 | Level design polish | 3 | 🟦 S3 | ✅ | Med | 5 | PBI-06
-PBI-19 | E2E functional/perf acceptance | 3 | 🟦 S3 | ✅ | High | 8 | PBI-13,16–18
+# Product Backlog
 
-</div></div><!--EndFragment-->
-</body>
-</html>
+**Legend:** ✅ Ready for implementation · 🔧 Ready for refinement · 💡 Ready for consideration
+
+| ID | Title | Sprint | Phase | Status | Prio | SP | Deps |
+|---|---|---:|:--:|:--:|:--:|--:|--|
+| PBI-01 | Evaluate photogrammetry software | 1 | S1 | ✅ | High | 5 | — |
+| PBI-02 | Stakeholder interviews & needs | 1 | S1 | ✅ | High | 3 | — |
+| PBI-03 | Project plan (milestones/risks) | 1 | S1 | ✅ | High | 3 | PBI-02 |
+| PBI-04 | Clean & fix initial 3D models | 2 | S2 | ✅ | High | 5 | PBI-01 |
+| PBI-05 | Full pipeline CR2→mesh→texture | 2 | S2 | ✅ | High | 8 | PBI-01 |
+| PBI-06 | Unity walkable scene | 2 | S2 | ✅ | High | 5 | PBI-04,PBI-05 |
+| PBI-07 | Basic interaction (hover/click/NPC) | 2 | S2 | ✅ | Med | 3 | PBI-06 |
+| PBI-08 | Mini-game integration | 2 | S2 | 🔧 | Med | 5 | PBI-06,PBI-07 |
+| PBI-09 | Basic usability/perf test | 2 | S2 | ✅ | High | 3 | PBI-06–08 |
+| PBI-10 | Web page & WebGL deploy | 2 | S2 | ✅ | High | 5 | PBI-06 |
+| PBI-11 | Post-deploy checks | 2 | S2 | ✅ | Med | 2 | PBI-10 |
+| PBI-12 | 3D model polish | 3 | S3 | ✅ | High | 5 | PBI-04,PBI-05 |
+| PBI-13 | Re-run workflow & publish | 3 | S3 | ✅ | High | 3 | PBI-12,PBI-10 |
+| PBI-14 | Prototype VI/backend test | 3 | S3 | 🔧 | Med | 5 | PBI-10,PBI-06 |
+| PBI-15 | Risk fallback: reconstruction | 3 | S3 | 💡 | Med | 5 | — |
+| PBI-16 | Multi-LOD export (L/M/H) | 3 | S3 | ✅ | High | 5 | PBI-12 |
+| PBI-17 | Unity perf benchmarks | 3 | S3 | ✅ | High | 3 | PBI-06,PBI-16 |
+| PBI-18 | Level design polish | 3 | S3 | ✅ | Med | 5 | PBI-06 |
+| PBI-19 | E2E functional/perf acceptance | 3 | S3 | ✅ | High | 8 | PBI-13,16–18 |
 
