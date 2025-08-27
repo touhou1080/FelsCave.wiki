@@ -48,5 +48,8 @@ As a researcher, I want to annotate and record mural locations so that I can use
 
 As a user, I want the 3D model to run smoothly on mobile devices so that I can avoid slow loading or laggy experiences.
 
+As a visitor, I want to explore the cave in a risk-free environment so that I don’t have to worry about hazards like falling rocks or unstable terrain caused by the earthquake.
+
 As a manager, I want to ensure the model is accurate and safe so that visitors can experience the virtual cave even though the real cave is closed.
-wip
+
+As a manager, I want to enable visitors to make voluntary donations through the web application so that the funds can be used for cave restoration and preservation efforts. wip
