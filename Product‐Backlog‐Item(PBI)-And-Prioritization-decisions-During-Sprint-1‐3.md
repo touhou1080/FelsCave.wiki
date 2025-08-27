@@ -1,6 +1,3 @@
-# Product Backlog (PBIs by Sprint, prioritized for implementation)
-
----
 
 ## Sprint 1 — Test photogrammetry software & project planning  
 **Goal:** Decide workflow + project plan
