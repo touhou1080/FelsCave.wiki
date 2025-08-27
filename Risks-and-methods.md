@@ -12,4 +12,4 @@ Method: The stakeholder can provide us a built 3D model. We will verify this mod
 Method: We will run through the whole workflow in the Spring2 to test the perfomance.
 
 5.The current model size is too large, potentially causing issues with importing into Blender or Maya and making further modifications challenging. 
-Method: We will run through the whole workflow in the Spring3 to test. 
+Method: We will run through the whole workflow in the Spring2 to test. 
