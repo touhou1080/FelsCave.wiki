@@ -13,6 +13,7 @@ Communicate with stakeholder to speed up development.(get a existed 3D model to 
 - Refine the 3D model and run through the whole process
 
 
-# Individual reflection:
+# Individual reflection
 [Individual reflection](https://github.com/touhou1080/FelsCave/wiki/Individual-reflection)
 
+# Stakeholder feedback and how it was addressed
