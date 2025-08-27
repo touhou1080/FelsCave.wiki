@@ -5,7 +5,7 @@ Communicate with stakeholder to speed up development.(get a existed 3D model to 
 
 
 # What didn’t go well
-- Device limitaion
+- Device limitaion, so we may not create the perfect model through our computer devices.
 
 
 # Improvements for next Sprint
