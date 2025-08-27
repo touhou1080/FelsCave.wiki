@@ -22,6 +22,10 @@
 - Learned the step-by-step workflow of photogrammetry, from photo alignment to dense cloud, mesh, and texture generation.
 - Successfully built a 3D model using the software, verifying that the workflow is clear and reproducible.
 - Collaborated with team members to assign tasks for the next project stage.
+### Hongyue Yu
+- Study how to generate 3d model by photogrammetry (RealityScan)
+- Study the background and geography of Fels Cave
+- Build the Agile document in gihub
 ## What didn’t go well
 ### Xinyu Yang:
 - Did not have enough time to make the project plan as detailed and thorough as expected  
@@ -33,6 +37,9 @@
 - didnt have well device for modelling. 
 ### Jianing Liu:
 - Did not know the software limitations in advance; after starting the work, I realized that the free version only allows up to 50 photos for generating a model.
+### Hongyue Yu:
+- Can't generate the whole model of cave since the limitaiton of decive.
+- 
 ## Improvements for next Sprint
 ### Xinyu Yang:
 - Refine and optimize the project plan to make it more comprehensive and detailed  
@@ -45,3 +52,6 @@
 ### Jianing Liu
 - Understand software limitations in advance
 - Keep personal notes and step-by-step records during the process to track what works and what doesn’t for future reference
+### Hongyue Yu
+- Communicate with stakeholder more frequently to determine the next step's task
+- Start the optimization of model, make sure it can run in website early.
