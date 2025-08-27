@@ -14,5 +14,5 @@ Method: We will run through the whole workflow in the Spring2 to test the perfom
 5.The current model size is too large, potentially causing issues with importing into Blender or Maya and making further modifications challenging. 
 Method: We will run through the whole workflow in the Spring2 to test. 
 
-6. Stakeholders request VR experience on mobile devices, which may face technical limitations and performance risks.
+6.Stakeholders request VR experience on mobile devices, which may face technical limitations and performance risks.
 Method: We will test the feasibility in Spring3 and ask stakeholders again to check the requirement.
