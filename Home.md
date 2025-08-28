@@ -8,7 +8,7 @@ Stakeholder meetings:
 [Stakeholder-meeting-minute-Sprint 1](https://github.com/touhou1080/FelsCave/wiki/Client-meeting-minute)
 
 Group meetings:
-[Group meetings-Sprint 1](https://github.com/touhou1080/FelsCave/wiki/Group-meeting%E2%80%902025%E2%80%908%E2%80%9021)
+[Group meetings](https://github.com/touhou1080/FelsCave/wiki/Group-meeting-home)
 
 Scrum roles:
 [Scrum roles](https://github.com/touhou1080/FelsCave/wiki/Scrum-roles)
