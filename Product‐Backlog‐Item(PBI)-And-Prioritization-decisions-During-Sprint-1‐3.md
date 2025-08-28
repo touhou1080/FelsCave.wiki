@@ -25,17 +25,6 @@
 | PBI-19 | E2E functional/perf acceptance | 3 | S3 | RFI | High | 8 | PBI-13,16–18 |
 
 
-# Sprint Board (End of Sprint 1)
-
-**Columns:** Backlog → W.I.P → Done  
-**Legend:** ✅ ready · 🔧 refine · 💡 consider
-
-| Backlog — Unprepared | Backlog — For Kick Off | W.I.P — To Do | W.I.P — In Progress | W.I.P — Out | Done — Sprint 1 |
-|---|---|---|---|---|---|
-| **S2/S3（仍需澄清或按需触发）**<br>• PBI-14 🔧 Prototype VI/backend test<br>• PBI-15 💡 Risk fallback: reconstruction | **S2（下一轮准备启动）**<br>• PBI-04 ✅ Clean & fix initial 3D models<br>• PBI-05 ✅ Full pipeline CR2→mesh→texture<br>• PBI-06 ✅ Unity walkable scene<br>• PBI-07 ✅ Basic interaction (hover/click/NPC)<br>• PBI-08 🔧 Mini-game integration<br>• PBI-09 ✅ Usability & performance test<br>• PBI-10 ✅ Web page & WebGL deploy<br>• PBI-11 ✅ Post-deploy checks<br><br>**S3（已准备但非下一轮）**<br>• PBI-12 ✅ 3D model polish<br>• PBI-13 ✅ Re-run workflow & publish<br>• PBI-16 ✅ Multi-LOD export (L/M/H)<br>• PBI-17 ✅ Unity perf benchmarks<br>• PBI-18 ✅ Level design polish<br>• PBI-19 ✅ E2E acceptance | — | — | — | • PBI-01 Evaluate photogrammetry software<br>• PBI-02 Stakeholder interviews & needs<br>• PBI-03 Project plan (milestones/risks) |
-
----
-
 
 ## Sprint 1 — Test photogrammetry software & project planning  
 **Goal:** Decide workflow + project plan
