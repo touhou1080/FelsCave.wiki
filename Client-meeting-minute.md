@@ -8,3 +8,14 @@
 2. Incorporation of information pop-ups in different areas of cave, attached to different rock art motifs etc similar to museum labels for tourists.  
 3. Further "gamification" of the cave? Use of avatars, NPCs etc as “Tour Guides”  
 4. Options for VR experience, considering likely needs of a) community, b) tourists, c) researchers, d) site managers. Consider the output platforms: a system in a museum, a website interaction, a phone app.
+
+# Sprint 1 Week 3
+1. Make sure stakeholder can provide a simplified 3D model, about 10GB.
+We have two choices: 
+(1)try to generate cave model from each part,then import to Blender and merge them manully.
+(2)directly use the provided model.
+2. About generate the model: first generate a low mesh model, import to Unity and run. For the painting part, use high resolution image and more vertice.
+Build the cave from ground level, try to merge them one by one.
+Most important part pictured on Wednesday morning.
+3 Gameplay.Be Creativity.Adding more gameplay elements,such like sound, pets, lights, npcs ... 
+
