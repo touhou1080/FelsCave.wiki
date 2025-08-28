@@ -11,3 +11,8 @@
 2. Confirm the week 3 presentation;
 
 3. Make sure that everyone has an assigned issue on the github page.
+
+# Sprint 1 Week 3
+1. Check the output of sprint 1;
+
+2. Add a file that maps github id to real name;
