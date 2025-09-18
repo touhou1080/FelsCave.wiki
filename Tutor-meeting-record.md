@@ -16,3 +16,8 @@
 1. Check the output of sprint 1;
 
 2. Add a file that maps github id to real name;
+
+# Sprint 2 Week 1
+1 Ask the goal of sprint 2
+2 Summurise the output of sprint 1, for our team, we should care more about the document, the reflection and recording.
+3 Encourage to join the Showcase
