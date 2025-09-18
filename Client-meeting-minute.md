@@ -19,7 +19,15 @@ Build the cave from ground level, try to merge them one by one.
 Most important part pictured on Wednesday morning.
 3 Gameplay.Be Creativity.Adding more gameplay elements,such like sound, pets, lights, npcs ... 
 
-# Sprint 2 Week 1
+
+
+# Sprint 2 – Week 1
+
 1. Align the need and the gameplay in the cave.
-2. The function of art showing, the NPC model, how to describe the painting.
+2. Art & NPC Design
+- Define the NPC dog’s appearance and capabilities.
+- Prepare painting assets and related descriptions.
+- Request input from Chris (stakeholder):
+  - Description of the painting.
+  - Dialogue for the terrier dog NPC.
 3. Advance device application and video of the full view, in order to merge the generated components.
