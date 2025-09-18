@@ -7,7 +7,8 @@
 - **Lighting Controls (MVP):** I can toggle a headlamp/ambient light and adjust brightness to reveal details without glare.
 - **Accessibility (MVP):** I can navigate using keyboard only; hotspots have screen-reader labels; subtitles/transcripts are available; a high-contrast mode exists.
 - **Performance Toggle (MVP):** I can switch graphics quality (High/Medium/Low); the site remembers my choice for my device.
-
+- **NPC Interaction :** I can interact with an NPC during a guided tour, receiving dialogue and hints related to the cave paintings.
+- **Detailed Painting Info :** I can access a detailed description of the painting, including context, and historical background.
 
 ## Community / Local & Indigenous Stakeholders
 - **Cultural Protocol Labels (MVP):** Items can show Traditional Knowledge (TK) or cultural labels (e.g., sacred/seasonal/gendered content) to guide respectful viewing and reuse.
