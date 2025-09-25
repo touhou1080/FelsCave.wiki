@@ -31,3 +31,8 @@ Most important part pictured on Wednesday morning.
   - Description of the painting.
   - Dialogue for the terrier dog NPC.
 3. Advance device application and video of the full view, in order to merge the generated components.
+
+# Sprint 2 – Week 2
+1. Import the complete cave model in Unity and display the visiting effect
+2. Formulate next tasks: develop interaction functions,such as detail UI, Paintings and Videos. A tour guide to introduce the cave. More gameplay parts.
+3. Stakeholder is safisfied with the scene, and we will still try to re-generate a more high-definition model by a new device.
