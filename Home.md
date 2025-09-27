@@ -2,10 +2,10 @@ Welcome to the FelsCave wiki!
 Here contains all documents for FelsCave.
 
 Tutor meetings:
-[Tutor-meeting-record-Sprint 1](https://github.com/touhou1080/FelsCave/wiki/Tutor-meeting-record)
+[Tutor-meeting-record-Sprint](https://github.com/touhou1080/FelsCave/wiki/Tutor-meeting-record)
 
 Stakeholder meetings:
-[Stakeholder-meeting-minute-Sprint 1](https://github.com/touhou1080/FelsCave/wiki/Client-meeting-minute)
+[Stakeholder-meeting-minute-Sprint](https://github.com/touhou1080/FelsCave/wiki/Client-meeting-minute)
 
 Group meetings:
 [Group meetings](https://github.com/touhou1080/FelsCave/wiki/Group-meeting-home)
