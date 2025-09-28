@@ -1,6 +1,13 @@
 # Client Meetings — Fels Cave Experience
 
-[[_TOC_]]
+## Table of Contents
+- [Sprint 1](#sprint-1)
+  - [Week 1](#sprint-1-week-1)
+  - [Week 2](#sprint-1-week-2)
+  - [Week 3](#sprint-1-week-3)
+- [Sprint 2](#sprint-2)
+  - [Week 1](#sprint-2-week-1)
+  - [Week 2](#sprint-2-week-2)
 
 
 
