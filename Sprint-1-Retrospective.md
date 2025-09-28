@@ -16,5 +16,3 @@ Communicate with stakeholder to speed up development.(get a existed 3D model to 
 # Individual reflection
 [Individual reflection](https://github.com/touhou1080/FelsCave/wiki/Individual-reflection)
 
-# Stakeholder feedback:
-[Stakeholder feedback](https://github.com/touhou1080/FelsCave/wiki/Stakeholder-feedback)
