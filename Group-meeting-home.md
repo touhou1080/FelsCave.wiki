@@ -1,8 +1,8 @@
-Group meeting-Sprint 1_1:
-[Group meetings-Sprint 1_1](https://github.com/touhou1080/FelsCave/wiki/Group-meeting%E2%80%902025%E2%80%908%E2%80%9021)
-
 Group meeting-Sprint 1_2:
-[Group meetings-Sprint 1_2](https://github.com/touhou1080/FelsCave/wiki/Sprint1-meeting-250828)
+[Group meetings-Sprint 1_2](https://github.com/touhou1080/FelsCave/wiki/Group-meeting%E2%80%902025%E2%80%908%E2%80%9021)
+
+Group meeting-Sprint 1_3:
+[Group meetings-Sprint 1_3](https://github.com/touhou1080/FelsCave/wiki/Sprint1-meeting-250828)
 
 
 Group meeting-Sprint 2_1:
