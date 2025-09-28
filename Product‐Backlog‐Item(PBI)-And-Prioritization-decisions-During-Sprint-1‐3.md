@@ -6,7 +6,7 @@
 |--------|--------------------------------------------|:------:|:----:|:-----:|:---:|---:|--------------------------|
 | PBI-01 | Evaluate photogrammetry software           |   1    |  S1  |  Fin  | High | 5 | —                        |
 | PBI-02 | Stakeholder interviews & needs             |   1    |  S1  |  Fin  | High | 3 | —                        |
-| PBI-03 | Project plan (milestones/risks)            |   1    |  S1  |  Fin  | High | 3 | PBI-02                   |
+| PBI-03 | Project plan             |   1    |  S1  |  Fin  | High | 3 | PBI-02                   |
 | PBI-04 | Refine 3D models                           |   2    |  S2  |  RFI  | High | 5 | PBI-01                   |
 | PBI-05 | Import into Unity & build walkable scene   |   2    |  S2  |  RFI  | High | 5 | PBI-04                   |
 | PBI-06 | Basic interactions (NPC/things) in Unity   |   2    |  S2  |  RFI  | Med  | 3 | PBI-05                   |
