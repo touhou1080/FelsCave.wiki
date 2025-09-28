@@ -27,8 +27,8 @@ After Align, Generate Mesh, Texturize, Before export, Adjust the paramters:
 <img width="767" height="119" alt="image" src="https://github.com/user-attachments/assets/8d3b6d6b-25b1-44c6-8852-f649964ba650" />
 <img width="515" height="287" alt="image" src="https://github.com/user-attachments/assets/7ec69d25-fc66-4c85-b1dc-ac98ac4bb284" />
 * Target triangle count: 100000
-* Custom maximal resolution: 8192x8192
-* Export format: Model: .fbs + Texture: .jpg/png
+* Custom maximal resolution: 1024*1024
+* Export format: Model: .obj + Texture: .jpg/png
 
 [API](https://rshelp.capturingreality.com/en-US/tools/simplify.htm)
 
