@@ -2,122 +2,178 @@
 
 **Legend:** RFI:Ready for implementation · RFR:Ready for refinement · RFC:Ready for consideration Fin:Has been finished
 
-| ID | Title | Sprint | Phase | Status | Prio | SP | Deps |
-|---|---|---:|:--:|:--:|:--:|--:|--|
-| PBI-01 | Evaluate photogrammetry software | 1 | S1 | Fin | High | 5 | — |
-| PBI-02 | Stakeholder interviews & needs | 1 | S1 | Fin | High | 3 | — |
-| PBI-03 | Project plan (milestones/risks) | 1 | S1 | Fin | High | 3 | PBI-02 |
-| PBI-04 | Clean & fix initial 3D models | 2 | S2 | RFI | High | 5 | PBI-01 |
-| PBI-05 | Full pipeline CR2→mesh→texture | 2 | S2 | RFI | High | 8 | PBI-01 |
-| PBI-06 | Unity walkable scene | 2 | S2 | RFI | High | 5 | PBI-04,PBI-05 |
-| PBI-07 | Basic interaction (hover/click/NPC) | 2 | S2 | RFI | Med | 3 | PBI-06 |
-| PBI-08 | Mini-game integration | 2 | S2 | RFR | Med | 5 | PBI-06,PBI-07 |
-| PBI-09 | Basic usability/perf test | 2 | S2 | RFI | High | 3 | PBI-06–08 |
-| PBI-10 | Web page & WebGL deploy | 2 | S2 | RFI | High | 5 | PBI-06 |
-| PBI-11 | Post-deploy checks | 2 | S2 | RFI | Med | 2 | PBI-10 |
-| PBI-12 | 3D model polish | 3 | S3 | RFI | High | 5 | PBI-04,PBI-05 |
-| PBI-13 | Re-run workflow & publish | 3 | S3 | RFI | High | 3 | PBI-12,PBI-10 |
-| PBI-14 | Prototype VI/backend test | 3 | S3 | RFR | Med | 5 | PBI-10,PBI-06 |
-| PBI-15 | Risk fallback: reconstruction | 3 | S3 | RFC | Med | 5 | — |
-| PBI-16 | Multi-LOD export (L/M/H) | 3 | S3 | RFI | High | 5 | PBI-12 |
-| PBI-17 | Unity perf benchmarks | 3 | S3 | RFI | High | 3 | PBI-06,PBI-16 |
-| PBI-18 | Level design polish | 3 | S3 | RFI | Med | 5 | PBI-06 |
-| PBI-19 | E2E functional/perf acceptance | 3 | S3 | RFI | High | 8 | PBI-13,16–18 |
+| ID     | Title                                      | Sprint | Phase | Status | Prio | SP | Deps                     |
+|--------|--------------------------------------------|:------:|:----:|:-----:|:---:|---:|--------------------------|
+| PBI-01 | Evaluate photogrammetry software           |   1    |  S1  |  Fin  | High | 5 | —                        |
+| PBI-02 | Stakeholder interviews & needs             |   1    |  S1  |  Fin  | High | 3 | —                        |
+| PBI-03 | Project plan (milestones/risks)            |   1    |  S1  |  Fin  | High | 3 | PBI-02                   |
+| PBI-04 | Refine 3D models                           |   2    |  S2  |  RFI  | High | 5 | PBI-01                   |
+| PBI-05 | Import into Unity & build walkable scene   |   2    |  S2  |  RFI  | High | 5 | PBI-04                   |
+| PBI-06 | Basic interactions (NPC/things) in Unity   |   2    |  S2  |  RFI  | Med  | 3 | PBI-05                   |
+| PBI-07 | Merge into one model                       |   2    |  S2  |  RFI  | High | 8 | PBI-04                   |
+| PBI-08 | Testing (basic usability & performance)    |   2    |  S2  |  RFI  | High | 3 | PBI-05, PBI-06           |
+| PBI-09 | Website page                               |   2    |  S2  |  RFI  | High | 5 | PBI-05                   |
+| PBI-10 | 3D model polish                            |   3    |  S3  |  RFR  | High | 5 | PBI-07                   |
+| PBI-11 | Re-run workflow & publish to site          |   3    |  S3  |  RFR  | High | 3 | PBI-10, PBI-09           |
+| PBI-12 | Improve interactions (NPC/things) in Unity |   3    |  S3  |  RFR  | High | 5 | PBI-06                   |
+| PBI-13 | Add more items into the game               |   3    |  S3  |  RFR  | Med  | 5 | PBI-12                   |
+| PBI-14 | Unity performance tests                    |   3    |  S3  |  RFR  | High | 3 | PBI-05, PBI-10, PBI-12   |
 
 
 
-## Sprint 1 — Test photogrammetry software & project planning  
-**Goal:** Decide workflow + project plan
 
-### PBIs
-1. **Evaluate photogrammetry software**  
-   - Test Agisoft Metashape, RealityCapture, Meshroom, COLMAP, 3DF Zephyr  
-   - Document the process  
+- ## Sprint 1 — Test photogrammetry software & project planning
 
-2. **Understand stakeholder requirements**  
-   - Conduct discussion/interview with stakeholders  
-   - Record needs, expectations, constraints (accuracy, performance, access)  
+  **Goal:** Decide workflow + project plan
 
-3. **Create project plan**  
-   - Define milestones, risks  
-   - Project plan published in Wiki & reviewed by team
+  ### PBI 1 — Evaluate photogrammetry software
 
----
+  **Acceptance Criteria**
 
-## Sprint 2 — Prototype workflow  
-**Goal:** Produce first working prototype (end-to-end)
+  - Each tool (Metashape, RealityCapture, Meshroom, COLMAP, 3DF Zephyr) completes: alignment → dense → mesh → texture.
 
-### PBIs
-1. **Refine 3D models**  
-   - Clean noisy scans, fix textures  
-   - **DoD:** at least one “good enough” model exported  
+  **Success Measures**
 
-2. **Run full pipeline (CR2 → TIFF/JPG → alignment → dense → mesh → texture)**  
-   - Automate CR2 conversion  
-   - Test alignment & texture quality  
+  - Repo contains scripts used.
 
-3. **Import into Unity & build walkable scene**  
-   - Add camera movement, navigation controls  
-   - **DoD:** user can walk around the scene  
 
-4. **Basic interactions (NPC/things)**  
-   - Implement object click/hover or NPC placeholder  
-   - **DoD:** at least one working interaction  
+  ### PBI 2 — Understand stakeholder requirements
 
-5. **Integrate one small mini-game**  
-   - Example: collect objects, trigger sound, unlock hotspot  
-   - **DoD:** mini-game runs without crash  
+  **Acceptance Criteria**
 
-6. **Testing (basic usability & performance)**  
-   - Check FPS, load time  
-   - **DoD:** test report created  
+  - make product vision
+  - PBI-prioritised feature list.
+  - Open questions and dependencies tracked; owners assigned.
+  **Success Measures**
+  - Sprint 2 PBIs trace to requirements.
 
-7. **Website page & deployment**  
-   - Build simple project page  
-   - Deploy 3D model via WebGL/embed  
-   - **DoD:** link accessible, tested on 2 browsers  
+  ### PBI 3 — Create project plan
 
-8. **Post-deploy tests**  
-   - Verify stability, accessibility  
-   - **DoD:** checklist complete, issues logged  
+  **Acceptance Criteria**
 
----
+  - Milestone timeline with owners and dates.
+  - Issue board: according to the PBIs, to plan the sprint 1-3 issues.
+  
+  **Success Measures**
+  - Plan page live in Wiki; board reflects milestones.
 
-##  Sprint 3 — Refinement & demo-ready  
-**Goal:** Deliver polished version for demo
+  ------
 
-### PBIs
-1. **3D model polish (2 people)**  
-   - Re-texture, clean geometry  
-   - **DoD:** polished model uploaded  
+  ## Sprint 2 — Prototype workflow
 
-2. **Re-run workflow & publish to site (1 person)**  
-   - Update model on website  
-   - **DoD:** latest version live & documented  
+  **Goal:** Produce first working prototype
 
-3. **Prototype VI/backend test**  
-   - Connect backend if needed (data logging, user sessions)  
-   - **DoD:** backend features tested & validated  
+  ### PBI 4 — Refine 3D models
 
-4. **Handle risk: stakeholder model quality**  
-   - Be prepared to reconstruct models  
-   - **DoD:** fallback reconstruction pipeline ready  
+  **Acceptance Criteria**
 
-5. **Export multi-LOD models (low/med/high)**  
-   - Manage textures in Blender  
-   - **DoD:** 3 LODs available & documented  
+  - One model exported
+  **Success Measures**
+  -  export files committed.
 
-6. **Unity performance tests**  
-   - Benchmark FPS, memory, texture load  
-   - **DoD:** performance report created  
 
-7. **Level design (Unity)**  
-   - Add lighting, props, layout polish  
-   - **DoD:** improved level playable  
+  ### PBI 5 — Import into Unity & build walkable scene
 
-8. **Functional & performance testing**  
-   - End-to-end test across devices  
-   - **DoD:** bug list closed, final demo-ready build uploaded  
+  **Acceptance Criteria**
+
+  - First-person movement, collision, pause.
+  - Scene loads with target model and basic lighting; WebGL build produced.
+  
+  **Success Measures**
+  - Could play a basic demo .
+
+  ### PBI 6 — Basic interactions (NPC/things) in Unity
+
+  **Acceptance Criteria**
+
+  - At least one interactive element: click tooltip or NPC placeholder with prompt.
+
+  **Success Measures**
+  - Interaction is discoverable (Relatively obvious) and repeatable without errors.
+
+  ### PBI 7 — Merge into one model
+
+  **Acceptance Criteria**
+
+  - Merge the part of  models generated by everyone into one model
+
+  **Success Measures**
+  - The model can be used.
+
+  ### PBI 8 — Testing (basic usability & performance)
+
+  **Acceptance Criteria**
+
+  - Test model and basic interaction in unity.
+
+  **Success Measures**
+  - People can play the basic game prototype.
+
+  ### PBI 9 — Website page 
+
+  **Acceptance Criteria**
+
+  - Project page with description and  WebGL build.
+   
+  **Success Measures**
+  - The web could be used locally.
+
+  ------
+
+  ## Sprint 3 — Refinement & demo-ready
+
+  **Goal:** Deliver a better version for demo
+
+  ### PBI 10 — 3D model polish
+
+  **Acceptance Criteria**
+
+  - Polished model replaces old in source of truth.
+  
+  **Success Measures**
+  -  change log and screenshots published.
+
+  ### PBI 11 — Re-run workflow & publish to site 
+
+  **Acceptance Criteria**
+
+  - Pipeline rerun on latest captures; site updated.
+  - Versioning noted.
+  
+  **Success Measures**
+  - “What’s New” entry in Wiki; live link verified.
+
+
+  ### PBI 12 — Improve  interactions (NPC/things) in Unity
+
+  **Acceptance Criteria**
+
+  - More interactive element: click tooltip or NPC placeholder with prompt.
+  - If could, add a small game.
+
+  **Success Measures**
+  - Make more interactive elements that can run.
+
+
+  ### PBI 13 — Add more items into the game
+
+  **Acceptance Criteria**
+
+  - Add items like NPC, murals or light source into the game.
+
+  **Success Measures**
+  - This items look nature in the game, and play the right function.
+
+  ### PBI 14 — Unity performance tests
+
+  **Acceptance Criteria**
+
+  - Testing of the completed functionality
+
+  **Success Measures**
+  - Performance report page.
+
+
 
 
 
