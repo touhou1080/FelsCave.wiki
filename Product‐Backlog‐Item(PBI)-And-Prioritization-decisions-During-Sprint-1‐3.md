@@ -1,12 +1,12 @@
 # Product Backlog
 
-**Legend:** RFI:Ready for implementation · RFR:Ready for refinement · RFC:Ready for consideration
+**Legend:** RFI:Ready for implementation · RFR:Ready for refinement · RFC:Ready for consideration Fin:Has been finished
 
 | ID | Title | Sprint | Phase | Status | Prio | SP | Deps |
 |---|---|---:|:--:|:--:|:--:|--:|--|
-| PBI-01 | Evaluate photogrammetry software | 1 | S1 | RFI | High | 5 | — |
-| PBI-02 | Stakeholder interviews & needs | 1 | S1 | RFI | High | 3 | — |
-| PBI-03 | Project plan (milestones/risks) | 1 | S1 | RFI | High | 3 | PBI-02 |
+| PBI-01 | Evaluate photogrammetry software | 1 | S1 | Fin | High | 5 | — |
+| PBI-02 | Stakeholder interviews & needs | 1 | S1 | Fin | High | 3 | — |
+| PBI-03 | Project plan (milestones/risks) | 1 | S1 | Fin | High | 3 | PBI-02 |
 | PBI-04 | Clean & fix initial 3D models | 2 | S2 | RFI | High | 5 | PBI-01 |
 | PBI-05 | Full pipeline CR2→mesh→texture | 2 | S2 | RFI | High | 8 | PBI-01 |
 | PBI-06 | Unity walkable scene | 2 | S2 | RFI | High | 5 | PBI-04,PBI-05 |
