@@ -52,9 +52,6 @@ Requirements and constraints:
 PhotoGrammetry softwares:
 [PhotoGrammetry softwares](https://github.com/touhou1080/FelsCave/wiki/PhotoGrammetry-softwares)
 
-Stakeholder feedback:
-[Stakeholder feedback](https://github.com/touhou1080/FelsCave/wiki/Stakeholder-feedback)
-
 Github Id to Real Name:
 [Github Id to Real Name](https://github.com/touhou1080/FelsCave/wiki/Github-Id-to-real-Name)
 
