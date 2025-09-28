@@ -13,11 +13,11 @@
 | PBI-07 | Merge into one model                       |   2    |  S2  |  RFI  | High | 8 | PBI-04                   |
 | PBI-08 | Testing (basic usability & performance)    |   2    |  S2  |  RFI  | High | 3 | PBI-05, PBI-06           |
 | PBI-09 | Website page                               |   2    |  S2  |  RFI  | High | 5 | PBI-05                   |
-| PBI-10 | 3D model polish                            |   3    |  S3  |  RFR  | High | 5 | PBI-07                   |
-| PBI-11 | Re-run workflow & publish to site          |   3    |  S3  |  RFR  | High | 3 | PBI-10, PBI-09           |
-| PBI-12 | Improve interactions (NPC/things) in Unity |   3    |  S3  |  RFR  | High | 5 | PBI-06                   |
+| PBI-10 | 3D model polish                            |   3    |  S3  |  RFR  | Med  | 5 | PBI-07                   |
+| PBI-11 | Re-run workflow & publish to site          |   3    |  S3  |  RFR  | Med  | 3 | PBI-10, PBI-09           |
+| PBI-12 | Improve interactions (NPC/things) in Unity |   3    |  S3  |  RFR  | Med  | 5 | PBI-06                   |
 | PBI-13 | Add more items into the game               |   3    |  S3  |  RFR  | Med  | 5 | PBI-12                   |
-| PBI-14 | Unity performance tests                    |   3    |  S3  |  RFR  | High | 3 | PBI-05, PBI-10, PBI-12   |
+| PBI-14 | Unity performance tests                    |   3    |  S3  |  RFR  | Med  | 3 | PBI-05, PBI-10, PBI-12   |
 
 
 
