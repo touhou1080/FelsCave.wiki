@@ -17,7 +17,9 @@
 ### Week 1
 
 **Location:** HIVE
+
  **Attendance:** Stakeholder (Ash Lenton,Christopher Ballard, Kit Nelson), Project Team
+
  **Agenda**
 
 - Confirm project baseline and delivery targets
@@ -43,7 +45,9 @@
 ### Week 2
 
 **Location:** HIVE
+
  **Attendance:** Stakeholder (Ash Lenton,Christopher Ballard, Kit Nelson), Project Team
+
  **Agenda**
 
 - First playable target in engine
@@ -71,7 +75,9 @@
 ### Week 3
 
 **Location:** HIVE
+
  **Attendance:** Stakeholder(Ash Lenton,Christopher Ballard), Project Team
+
  **Agenda**
 
 - 3D model source decision
@@ -114,6 +120,7 @@
 ### Week 1
 
 **Location:** HIVE
+
  **Attendance:** Stakeholder (Ash Lenton,Mem Wilson, Kit Nelson), Project Team
 
 **What results has our team delivered**
@@ -158,6 +165,7 @@ The content the project team have worked on has already gotten off to a good sta
 ### Week 2
 
 **Location:** HIVE
+
  **Attendance:** Stakeholder (Ash Lenton), Project Team
 
 **What results has our team delivered**
