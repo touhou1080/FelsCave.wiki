@@ -31,9 +31,6 @@ Sprint Goal:
 Milestone:
 [Milestone](https://github.com/touhou1080/FelsCave/wiki/Milestone)
 
-Increment:
-[Increment- plan](https://github.com/touhou1080/FelsCave/wiki/Increment--%E2%80%90plan)
-
 Product-Backlog-Item(PBI) And Prioritization decisions During Sprint 1-3:
 [Product-Backlog-Item(PBI) And Prioritization decisions During Sprint 1-3](https://github.com/touhou1080/FelsCave/wiki/Product%E2%80%90Backlog%E2%80%90Item(PBI)-And-Prioritization-decisions-During-Sprint-1%E2%80%903)
 
