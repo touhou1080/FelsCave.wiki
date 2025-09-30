@@ -34,8 +34,8 @@ Milestone:
 Product-Backlog-Item(PBI) And Prioritization decisions During Sprint 1-3:
 [Product-Backlog-Item(PBI) And Prioritization decisions During Sprint 1-3](https://github.com/touhou1080/FelsCave/wiki/Product%E2%80%90Backlog%E2%80%90Item(PBI)-And-Prioritization-decisions-During-Sprint-1%E2%80%903)
 
-Sprint 1 Retrospective:
-[Sprint 1 Retrospective](https://github.com/touhou1080/FelsCave/wiki/Sprint-1-Retrospective)
+Sprint Retrospective:
+[Sprint Retrospective](https://github.com/touhou1080/FelsCave/wiki/Sprint-Retrospective)
 
 Risks and methods:
 [Risks and methods](https://github.com/touhou1080/FelsCave/wiki/Risks-and-methods)
