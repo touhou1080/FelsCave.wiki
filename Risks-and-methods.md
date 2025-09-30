@@ -17,10 +17,11 @@
 6.Stakeholders request VR experience on mobile devices, which may face technical limitations and performance risks.
 - Method: We will test the feasibility in Spring3 and ask stakeholders again to check the requirement.
 
-7. In the Unity scene, a local Indigenous model needs to be added, but relevant assets may not be available, requiring us to build the model ourselves.  - Method: We will search for open-source or licensed assets first, and if none are suitable, we will consider creating a simplified custom model. 
+7. In the Unity scene, a local Indigenous model needs to be added, but relevant assets may not be available, requiring us to build the model ourselves.
+ - Method: We will search for open-source or licensed assets first, and if none are suitable, we will consider creating a simplified custom model. 
 
-8. In the Unity scene, the ground texture needs to be completed since the photos did not capture it, which may lead to unnatural transitions or inconsistent materials. 
+8. In the Unity scene, the ground texture needs to be completed since the photos did not capture it, which may lead to unnatural transitions or inconsistent materials.
 - Method: We will use texture blending and procedural tools to smooth the transition, and test different approaches to achieve visual consistency. 
 
-9. Team members are not very familiar with Unity development, which may result in insufficient standard documentation and communication issues. 
+9. Team members are not very familiar with Unity development, which may result in insufficient standard documentation and communication issues.
 - Method: We will establish clear documentation standards (scene naming, script storage, testing guidelines) and hold regular sync meetings to reduce misalignment. 
