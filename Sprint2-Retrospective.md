@@ -33,3 +33,10 @@ Interface drift: UI proceeded without early interface contracts; dynamic asset h
 Terminology & version mismatch: Different names for the same concept; Unity version diverged; extra sync time.
 
 Hardware constraints: School machine helped but still required model size discipline and earlier smoke tests.
+
+
+### Sprint 3 focus
+
+Vertical slice: load a lightweight cave scene, interact with at least one mural detail panel, and show a minimal UI flow.
+
+Each feature crew delivers a runnable prototype with explicit inputs&outputs.
