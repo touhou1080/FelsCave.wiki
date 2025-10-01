@@ -23,3 +23,6 @@ Another key challenge happened during the Unity prototype development. Since I h
 
 Through these experiences, I learned the necessity of technical adaptability, as well as the critical role of communication and documentation in collaborative development. In future sprints, I plan to establish clearer technical standards with my team to prevent misalignment between different parts of the project.
 
+## Dongkai Wang
+
+In this sprint, I learned a lot. First of all, our team collaboration went really well. Everyone actively contributed to the project and played their part. I also took an active role in the teamwork, mainly focusing on model optimization and participating in the development of the Unity demo. Through this process, I gained valuable knowledge and skills related to 3D reconstruction and 3D model editing, which greatly improved my abilities and gave me a lot of valuable experience.
