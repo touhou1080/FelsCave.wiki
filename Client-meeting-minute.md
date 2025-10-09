@@ -208,8 +208,6 @@ The project team's basic game model made in Unity is perfect.
 <a id="sprint-2-week-3"></a>
 ### Week 3
 
-# Week 3 Meeting Minutes
-
 **Location:** HIVE (ANU)  
 **Attendance:** Stakeholder (Mem Wilson), Project Team  
 
@@ -262,11 +260,11 @@ The project team's basic game model made in Unity is perfect.
 | ------- | ------------ | -------- |
 | Integrate **first mural (chief)**: import high-res texture, create interaction hotspot, and display detail UI | Project Team | End of Sprint 3 |
 | Provide **mural description**, **guide narration**, and **cave background story** | Mem Wilson | End of Sprint 3 |
-| Produce **high-resolution mural assets** (capture/regenerate, optimize), ensuring crisp readability in-scene | Project Team | End of Sprint 3 |
+| Produce **high-resolution mural assets** (capture, optimize), ensuring crisp readability in-scene | Project Team | End of Sprint 3 |
 | Implement **mini-game: ritual lighting the cave** (simple sequence + feedback) | Project Team | End of Sprint 3 |
-| Draft **CARE alignment plan**: map principles to design/dev decisions; list 1–2 questions per principle | Project Team | End of Sprint 3 |
+| Draft **CARE alignment plan**: map principles to design decisions; list 1–2 questions per principle | Project Team | End of Sprint 3 |
 | Define **usage/permission scope** and record acknowledgements | Project Team + Mem | End of Sprint 3 |
-| Improve **cave visuals** (lighting, materials, performance) and ensure mural visibility/readability | Project Team | End of Sprint 3 |
+| Improve **cave visuals** (lighting, materials, performance) and ensure mural visibilityy | Project Team | End of Sprint 3 |
 | Prepare **developer documentation** (“How to develop this project” build & content guide) | Project Team | End of Sprint 3 |
 | Maintain **contributor attribution log** for final submission | Project Team | End of Sprint 3 |
 
