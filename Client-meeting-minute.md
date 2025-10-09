@@ -8,6 +8,7 @@
 - [Sprint 2](#sprint-2)
   - [Week 1](#sprint-2-week-1)
   - [Week 2](#sprint-2-week-2)
+  - [Week 3](#sprint-2-week-3)
 
 
 <a id="sprint-1"></a>
@@ -204,5 +205,69 @@ The project team's basic game model made in Unity is perfect.
 | Import the better cave model in Unity and display the visiting effect | Project Team | The end of Sprint 2 |
 
 
+<a id="sprint-2-week-3"></a>
+### Week 3
+
+# Week 3 Meeting Minutes
+
+**Location:** HIVE (ANU)  
+**Attendance:** Stakeholder (Mem Wilson), Project Team  
+
+
+## What Results Has Our Team Delivered
+
+- Presented the current cave model and an in-cave exhibition demo in Unity (first-person walkthrough).  
+- Demonstrated the **basic interaction logic** for murals (trigger zones + UI prompt flow).  
+- **Note:** Current cave visuals are not ideal; mural textures/details are not yet displayed in the scene.  
+
+
+## Feedback from the Client (Mem Wilson)
+
+- The Unity in-cave exhibition direction is appropriate.  
+- For **Sprint 3**, focus on **a single mural first** — the first mural about the **cave’s chief** — to ensure depth and quality before scaling.  
+- Mem will provide:  
+  - Mural description  
+  - Guide dialogue  
+  - Cave background story  
+- Deliver a **high-resolution version of the first mural** within Sprint 3.  
+
+## Agenda
+
+- Integrate the first mural (chief) assets and interactions into Unity.  
+- Plan the guide narration flow and content placement in-scene.  
+- Define quality targets for high-resolution mural capture and rendering.  
+- Align all development work with **CARE principles** and prepare related documentation.  
+
+---
+
+## Discussion Points
+
+- **Sprint 3 Focus:** Deliver a polished, high-definition first-mural experience with visuals, interaction, and narration.  
+- **Content Pipeline:** Await Mem’s textual content; team prepares placeholders and integration hooks.  
+- **Mini-game Concept:** Develop a “ritual to light the cave” as an onboarding/activation mechanic.  
+- **CARE Alignment:**  
+  - Follow CARE principles during development.  
+  - For final submission, include:  
+    1. Contributor attributions  
+    2. How CARE guided the project  
+    3. 1–2 reflective questions per CARE principle  
+    4. A statement on project usage and permissions  
+- **Documentation:** Provide a “how to develop this project” guide in the final deliverables.  
+
+---
+
+## Action Items
+
+| Action | Responsible | Due Date |
+| ------- | ------------ | -------- |
+| Integrate **first mural (chief)**: import high-res texture, create interaction hotspot, and display detail UI | Project Team | End of Sprint 3 |
+| Provide **mural description**, **guide narration**, and **cave background story** | Mem Wilson | End of Sprint 3 |
+| Produce **high-resolution mural assets** (capture/regenerate, optimize), ensuring crisp readability in-scene | Project Team | End of Sprint 3 |
+| Implement **mini-game: ritual lighting the cave** (simple sequence + feedback) | Project Team | End of Sprint 3 |
+| Draft **CARE alignment plan**: map principles to design/dev decisions; list 1–2 questions per principle | Project Team | End of Sprint 3 |
+| Define **usage/permission scope** and record acknowledgements | Project Team + Mem | End of Sprint 3 |
+| Improve **cave visuals** (lighting, materials, performance) and ensure mural visibility/readability | Project Team | End of Sprint 3 |
+| Prepare **developer documentation** (“How to develop this project” build & content guide) | Project Team | End of Sprint 3 |
+| Maintain **contributor attribution log** for final submission | Project Team | End of Sprint 3 |
 
 
