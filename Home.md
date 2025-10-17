@@ -37,8 +37,8 @@ Sprint Goal:
 Milestone:
 [Milestone](https://github.com/touhou1080/FelsCave/wiki/Milestone)
 
-Product-Backlog-Item(PBI) And Prioritization decisions During Sprint 1-3:
-[Product-Backlog-Item(PBI) And Prioritization decisions During Sprint 1-3](https://github.com/touhou1080/FelsCave/wiki/Product%E2%80%90Backlog%E2%80%90Item(PBI)-And-Prioritization-decisions-During-Sprint-1%E2%80%903)
+Product-Backlog-Item(PBI):
+[Product-Backlog-Item(PBI)](https://github.com/users/touhou1080/projects/3/views/6)
 
 Sprint Retrospective:
 [Sprint Retrospective](https://github.com/touhou1080/FelsCave/wiki/Sprint-Retrospective)
