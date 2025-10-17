@@ -319,7 +319,8 @@ The project team's basic game model made in Unity is perfect.
 
 ------
 
-# Sprint 3 – Week 2
+<a id="sprint-3-week-2"></a>
+### Week 2
 
 **Location:** HIVE (ANU)
  **Attendance:** Stakeholders (Ash, Chris, Mem), Project Team
