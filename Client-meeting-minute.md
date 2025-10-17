@@ -271,12 +271,94 @@ The project team's basic game model made in Unity is perfect.
 | Maintain **contributor attribution log** for final submission | Project Team | End of Sprint 6 |
 
 
+
 <a id="sprint-3"></a>
 ## Sprint 3
 
 <a id="sprint-3-week-1"></a>
 ### Week 1
 
+**Location:** HIVE (ANU)
+ **Attendance:** Stakeholder (Ash), Project Team
+
+## What Results Has Our Team Delivered
+
+- Imported the **low-resolution cave model** into Unity and enabled a **first-person walkthrough**.
+- Implemented **basic gameplay logic**:
+  1. Player movement in Unity;
+  2. Object interaction to **display images and related text** in-scene.
+
+> Note: High-resolution model still too heavy for direct use; interaction flows are basic (no dialogue yet).
+
+## Feedback from the Client (Ash)
+
+- Direction is on track; keep iterating in Unity.
+- Prioritise getting a **performant high-res slice** of the cave into Unity to validate framerate.
+- Start prototyping a **minimal dialogue flow** to test narrative beats.
+
+## Agenda
+
+- Plan **mesh slicing** pipeline for the high-res cave so it can be imported and run in real time.
+- Define a **baseline dialogue system** (simple UI + trigger zones) for scene narration.
+- Identify performance targets (draw calls, texture sizes) for the first playable slice.
+
+## Discussion Points
+
+- **Content Pipeline:** Move from low-res to **sliced high-res** meshes; test LODs and baking lightmaps.
+- **Interaction MVP:** Keep UI simple and readable; ensure images/text pop up reliably at hotspots.
+- **Risk:** File sizes and memory footprint; mitigate with mesh segmentation and texture compression.
+
+## Action Items
+
+| Action                                                       | Responsible        | Due Date            |
+| ------------------------------------------------------------ | ------------------ | ------------------- |
+| Slice high-res model for Unity import | Project Team       | The end of Sprint3 |
+| Prototype basic **dialogue** (trigger → subtitle panel)      | Project Team       | The end of Sprint3 |
+| Validate interaction hotspots (image + text display) on low-res scene | Project Team       | The end of Sprint3 |
+| Review performance targets (FPS, texture budgets) with Ash   | Project Team & Ash | The end of Sprint3 |
+
+------
+
+# Sprint 3 – Week 2
+
+**Location:** HIVE (ANU)
+ **Attendance:** Stakeholders (Ash, Chris, Mem), Project Team
+
+## What Results Has Our Team Delivered
+
+- Demonstrated the **high-resolution cave model** imported into Unity (initial pass).
+- Continued integrating **core interaction logic** (movement, hotspot prompts, image&text display).
+
+> Note: Brightness and material tuning still needed; further **slicing** of the high-res mesh required for performance.
+
+## Feedback from the Client (Cris, Mem, Ash)
+
+- **Cris:** Provided detailed **Fels Cave background** and context to inform narration and exhibition logic.
+- **New Concept (Future Scope):** A **boat-ride approach experience** to Fels Cave with historical narration (to be considered **after** the cave scene is solid).
+- **Mem & Ash:** Proceed with current cave scene; improve readability (materials and lighting).
+
+## Agenda
+
+- Continue **slicing** the high-res model for stability and FPS.
+- **Adjust materials and lighting** for better visibility and texture readability.
+- Maintain progress on the **dialogue flow** and trigger-based narration (align with Cris’ content).
+- Capture content needs from Cris/Mem for narration text and asset references.
+
+## Discussion Points
+
+- **Narrative Integration:** Start mapping Cris’ background info into short, subtitled beats; keep future boat-ride concept in backlog.
+- **Visual Quality:** Increase luminance and contrast of key materials; test different light rigs/post-processing for legibility.
+- **Performance:** Profile scene with Profiler; verify memory and draw calls post-slicing.
+
+## Action Items
+
+| Action                                                       | Responsible                 | Due Date            |
+| ------------------------------------------------------------ | --------------------------- | ------------------- |
+| Further **slice** and optimise high-res model; verify FPS on target hardware | Project Team                | End of Sprint 3  |
+| **Tune materials and brightness**; ensure murals and rock details read clearly | Project Team                | End of Sprint 3  |
+| Draft initial **narration script** based on Cris’ inputs; wire into dialogue UI | Project Team & Cris         | End of Sprint 3 |
+| Park the **boat-ride prelude** concept in backlog with notes (scope after cave scene) | Project Team & Stakeholders | End of Sprint 6  |
+| Maintain interaction stability (hotspots, image/text popups) | Project Team                | End of Sprint 3           |
 
 
 
