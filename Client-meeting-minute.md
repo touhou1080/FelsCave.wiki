@@ -9,6 +9,9 @@
   - [Week 1](#sprint-2-week-1)
   - [Week 2](#sprint-2-week-2)
   - [Week 3](#sprint-2-week-3)
+- [Sprint 3](#sprint-3)
+  - [Week 1](#sprint-3-week-1)
+  - [Week 2](#sprint-3-week-2)
 
 
 <a id="sprint-1"></a>
@@ -266,5 +269,14 @@ The project team's basic game model made in Unity is perfect.
 | Improve **cave visuals** (lighting, materials, performance) and ensure mural visibilityy | Project Team | End of Sprint 3 |
 | Prepare **developer documentation** (“How to develop this project” build & content guide) | Project Team | End of Sprint 6 |
 | Maintain **contributor attribution log** for final submission | Project Team | End of Sprint 6 |
+
+
+<a id="sprint-3"></a>
+## Sprint 3
+
+<a id="sprint-3-week-1"></a>
+### Week 1
+
+
 
 
