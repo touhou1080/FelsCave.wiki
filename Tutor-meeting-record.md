@@ -18,12 +18,12 @@
 3 Encourage to join the Showcase  
 
 # Sprint 2 Week 3
-1.check out the results of our sprint2
+1.Check out the results of our sprint2
 
 
 # Sprint 3 Week 1
 1 Ask the goal of sprint 3
-2.give us an idea about how to manage the project easily and conveniently.
+2.Give us an idea about how to manage the project easily and conveniently.
 
 
 
