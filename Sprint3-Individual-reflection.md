@@ -1,22 +1,54 @@
 
 ***
 
-# **Yuxi Liu**
+# Sprint 3 — Personal Retrospective
+
+## Xinyu Yang
+## 1. What Went Well
+
+* **Project Board Consolidation:** Successfully migrated scattered Product Backlog Items (PBIs) and Milestones into a single GitHub Project ("Team Planning"), providing the team with a single source of truth for project scope and status.
+* **Clearer Workflow:** Introduced a 4-stage status workflow ("Ready for Consideration" $\rightarrow$ "Ready for Refinement" $\rightarrow$ "Ready for Implementation" $\rightarrow$ "Done"), which made the grooming and hand-off processes more explicit and standardized.
+* **Improved Traceability:** Established clear links between PBIs $\leftrightarrow$ Issues $\leftrightarrow$ Commits, enabling us to quickly audit the entire process from decision to implementation.
+* **Role Clarity:** Clarified the Assignee, Milestone, Size, Estimate, and Status for each PBI, effectively reducing confusion over task ownership.
+* **Standardized Meeting Records:** Created uniform templates for Tutor, Stakeholder, and internal Team meetings, ensuring updates are consistent and easily searchable.
+* **Risk-Aware Task Design (#23):** For task #23 ("Add mural description, guide narration, and cave background story"), I wrote forward-thinking Acceptance Criteria (AC). These criteria allowed the task to be tested even without the final text from the stakeholder (Mem). This decoupled design ensured that feature development (the related game logic path) was not blocked by content delivery delays, and the logic was implemented and tested as planned.
+* **The unity test went smoothly:**I tested the logic of the unity-related implementation.
+
+
+## 2. What Could Have Gone Better
+
+* **Status Noise:** I moved the same card across multiple columns in a short period. This created "noise" in the status signal and may have confused other team members about the true state of the task.
+* **Insufficient Test Depth:** While the core logic was tested, negative and edge cases were not systematically enumerated or tested.
+
+## 3. What I Could Try Differently Next Time
+
+* **1. Tighten the Workflow:**
+    * **Regulate Status Changes:** Limit arbitrary card movement. Only move cards when a substantive state change occurs, and add a brief note (e.g., in a comment) when doing so.
+
+* **2. Normalize Estimation:**
+    * **Hold a Calibration Session:** Schedule a 1-hour estimation calibration meeting. Use 3-4 completed PBIs as "reference anchors" to build a team consensus on the meaning of each Size/Estimate value, enabling accurate velocity tracking in the future.
+
+* **2.Further study of unity skills**
+    * **Develop animation effects:** The next sprint will try to help develop animation effects
+
+
+
+## **Yuxi Liu**
 ## _What went well_
 In this sprint, my main task was to make a CARE principle alignment plan. During the making process, I seriously learned what the principles represent, and carefully design the goals and reflective questions as well as practice suggestions. Plan is detailed and my teammates are willing to abide by it when they are doing their own parts of task. I believe this plan could make our work better benefit the indigenous community.
 ## _What could have gone better_
 The making of CARE plan is too late since we had already finished a large amount of work before making of this plan. This let the beginning of our team's work have a little bit deviation from the CARE principle.
-## _What could we try differently next time_
+## _What I Could Try Differently Next Time_
 next sprint we must comprehensively comply with the CARE principles when we make our work. besides, maybe I can try to do more work related to software developing and 3D modelling which could allow me learn more practical programming skills, though making CARE plan is a great job.
 
 ***
 
-# **Hongyue Yu**
+## **Hongyue Yu**
 ## _What went well_
 Communicate with stakeholder to get what they are satisfied, what they want to see or test in the future.
 So we optimise the cave model to get a higher resolution texture, a more suitablt vertex count.
 Appending a surrounding scene about the sea and islands, as a introduction to the cave exploration.
 ## _What could have gone better_
 A more appropriate division of labor
-## _What could we try differently next time_
+## _What I Could Try Differently Next Time_
 Integrating the perspective of tourists during the development process
