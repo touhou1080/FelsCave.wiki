@@ -52,3 +52,13 @@ Appending a surrounding scene about the sea and islands, as a introduction to th
 A more appropriate division of labor
 ## _What I Could Try Differently Next Time_
 Integrating the perspective of tourists during the development process
+
+---
+
+## **Jianing Liu**
+## _What went well_
+In this sprint, I was mainly responsible for the UI interaction part in Unity. I implemented the logic that allows players to interact with objects and trigger pop-up image introductions, making the exhibition information more intuitive and visually engaging. In addition, I integrated the Dialogue Editor system, enabling NPCs to interact naturally with the player. Through these implementations, our scene became more interactive and narrative-driven, enhancing user engagement in the cave environment.
+## _What could have gone better_
+Some UI elements still lacked transition effects or animation feedback, which made interactions feel slightly abrupt. Additionally, the dialogue system could be further improved to better synchronize player control states during the conversation.
+## _What I Could Try Differently Next Time_
+Collaborate more closely with the modeling team to ensure consistent lighting and presentation between models and UI pop-ups.
