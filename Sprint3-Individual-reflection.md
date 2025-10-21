@@ -22,16 +22,16 @@
 
 ## 3. What I Could Try Differently Next Time
 
-* **1. Tighten the Workflow:**
-    * **Regulate Status Changes:** Limit arbitrary card movement. Only move cards when a substantive state change occurs, and add a brief note (e.g., in a comment) when doing so.
+**1. Tighten the Workflow:**
+  * **Regulate Status Changes:** Limit arbitrary card movement. Only move cards when a substantive state change occurs, and add a brief note (e.g., in a comment) when doing so.
 
-* **2. Normalize Estimation:**
-    * **Hold a Calibration Session:** Schedule a 1-hour estimation calibration meeting. Use 3-4 completed PBIs as "reference anchors" to build a team consensus on the meaning of each Size/Estimate value, enabling accurate velocity tracking in the future.
+**2. Normalize Estimation:**
+  * **Hold a Calibration Session:** Schedule a 1-hour estimation calibration meeting. Use 3-4 completed PBIs as "reference anchors" to build a team consensus on the meaning of each Size/Estimate value, enabling accurate velocity tracking in the future.
 
-* **2.Further study of unity skills**
-    * **Develop animation effects:** The next sprint will try to help develop animation effects
+**2.Further study of unity skills**
+  * **Develop animation effects:** The next sprint will try to help develop animation effects
 
-
+---
 
 ## **Yuxi Liu**
 ## _What went well_
@@ -41,7 +41,7 @@ The making of CARE plan is too late since we had already finished a large amount
 ## _What I Could Try Differently Next Time_
 next sprint we must comprehensively comply with the CARE principles when we make our work. besides, maybe I can try to do more work related to software developing and 3D modelling which could allow me learn more practical programming skills, though making CARE plan is a great job.
 
-***
+---
 
 ## **Hongyue Yu**
 ## _What went well_
