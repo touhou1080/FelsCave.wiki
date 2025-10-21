@@ -4,7 +4,7 @@
 # Sprint 3 — Personal Retrospective
 
 ## Xinyu Yang
-## 1. What Went Well
+## _What Went Well_
 
 * **Project Board Consolidation:** Successfully migrated scattered Product Backlog Items (PBIs) and Milestones into a single GitHub Project ("Team Planning"), providing the team with a single source of truth for project scope and status.
 * **Clearer Workflow:** Introduced a 4-stage status workflow ("Ready for Consideration", "Ready for Refinement", "Ready for Implementation", "Done"), which made the grooming and hand-off processes more explicit and standardized.
@@ -15,12 +15,12 @@
 * **The unity test went smoothly:**I tested the logic of the unity-related implementation.
 
 
-## 2. What Could Have Gone Better
+## _What Could Have Gone Better_
 
 * **Status Noise:** I moved the same card across multiple columns in a short period. This created "noise" in the status signal and may have confused other team members about the true state of the task.
 * **Insufficient Test Depth:** While the core logic was tested, negative and edge cases were not systematically enumerated or tested.
 
-## 3. What I Could Try Differently Next Time
+## _What I Could Try Differently Next Time_
 
 **1. Tighten the Workflow:**
   * **Regulate Status Changes:** Limit arbitrary card movement. Only move cards when a substantive state change occurs, and add a brief note (e.g., in a comment) when doing so.
