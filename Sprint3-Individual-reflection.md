@@ -7,8 +7,8 @@
 ## 1. What Went Well
 
 * **Project Board Consolidation:** Successfully migrated scattered Product Backlog Items (PBIs) and Milestones into a single GitHub Project ("Team Planning"), providing the team with a single source of truth for project scope and status.
-* **Clearer Workflow:** Introduced a 4-stage status workflow ("Ready for Consideration" $\rightarrow$ "Ready for Refinement" $\rightarrow$ "Ready for Implementation" $\rightarrow$ "Done"), which made the grooming and hand-off processes more explicit and standardized.
-* **Improved Traceability:** Established clear links between PBIs $\leftrightarrow$ Issues $\leftrightarrow$ Commits, enabling us to quickly audit the entire process from decision to implementation.
+* **Clearer Workflow:** Introduced a 4-stage status workflow ("Ready for Consideration", "Ready for Refinement", "Ready for Implementation", "Done"), which made the grooming and hand-off processes more explicit and standardized.
+* **Improved Traceability:** Established clear links between PBIs&Issues&Commits, enabling us to quickly audit the entire process from decision to implementation.
 * **Role Clarity:** Clarified the Assignee, Milestone, Size, Estimate, and Status for each PBI, effectively reducing confusion over task ownership.
 * **Standardized Meeting Records:** Created uniform templates for Tutor, Stakeholder, and internal Team meetings, ensuring updates are consistent and easily searchable.
 * **Risk-Aware Task Design (#23):** For task #23 ("Add mural description, guide narration, and cave background story"), I wrote forward-thinking Acceptance Criteria (AC). These criteria allowed the task to be tested even without the final text from the stakeholder (Mem). This decoupled design ensured that feature development (the related game logic path) was not blocked by content delivery delays, and the logic was implemented and tested as planned.
