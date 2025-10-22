@@ -1,6 +1,4 @@
 
-**Team Sprint 3 Retrospective**
-
 This sprint saw significant progress in both our technical implementation and our team processes. We successfully integrated complex 3D models, deployed a functional WebGL build, and implemented core interactive systems. We also established foundational frameworks for project management and ethical alignment. Our focus for the next sprint will be on optimizing these systems, improving cross-functional collaboration, and enhancing the overall user experience.
 
 ### What Went Well
