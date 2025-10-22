@@ -17,17 +17,13 @@
 ## _What Could Have Gone Better_
 
 * **Status Noise:** I moved the same card across multiple columns in a short period. This created "noise" in the status signal and may have confused other team members about the true state of the task.
-* **Insufficient Test Depth:** While the core logic was tested, negative and edge cases were not systematically enumerated or tested.
 
 ## _What I Could Try Differently Next Time_
 
-**1. Tighten the Workflow:**
+**Tighten the Workflow:**
   * **Regulate Status Changes:** Limit arbitrary card movement. Only move cards when a substantive state change occurs, and add a brief note (e.g., in a comment) when doing so.
 
-**2. Normalize Estimation:**
-  * **Hold a Calibration Session:** Schedule a 1-hour estimation calibration meeting. Use 3-4 completed PBIs as "reference anchors" to build a team consensus on the meaning of each Size/Estimate value, enabling accurate velocity tracking in the future.
-
-**2.Further study of unity skills**
+**Further study of unity skills**
   * **Develop animation effects:** The next sprint will try to help develop animation effects
 
 ---
