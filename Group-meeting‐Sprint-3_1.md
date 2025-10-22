@@ -27,8 +27,3 @@ Oct.9
 ## Definition of Done
 
 - Acceptance checklist ticked inside the Issue with evidence links.
-
-## Risks & Mitigations
-
-- **External content dependency:** If assets/text are delayed, ship with placeholders and swappable data; switch to final assets next sprint.
-- **Visibility vs performance:** Prioritize mural readability first; optimize performance iteratively after visibility baseline is met.
