@@ -355,7 +355,7 @@ The project team's basic game model made in Unity is perfect.
 | Further **slice** and optimise high-res model; verify FPS on target hardware | Project Team                | End of Sprint 3  |
 | **Tune materials and brightness**; ensure murals and rock details read clearly | Project Team                | End of Sprint 3  |
 | Draft initial **narration script** based on Cris’ inputs; wire into dialogue UI | Project Team & Cris         | End of Sprint 3 |
-| Park the **boat-ride prelude** concept in note (scope after cave scene) | Project Team & Stakeholders | End of Sprint 6  |
+| Park the **boat-ride prelude** concept in note (scope after cave scene) | Project Team & Stakeholders | End of Sprint 3  |
 
 
 
