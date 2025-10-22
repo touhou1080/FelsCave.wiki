@@ -1,5 +1,7 @@
 # Sprint 3 – Week 1: First Team Meeting Plan
-Oct.9
+
+## Date
+Oct-9
 
 ## Objectives
 
