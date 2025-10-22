@@ -2,25 +2,35 @@
 
 ## M1 | start & plan: 
 
-Project plan and relavant documents, private repo ready; sample reconstruction validated by using different software.
+1.Study photogrammetry software
+2.Try to generate 3d model of fels cave
+3.Do project plan and make relavant documents
 
 ## M2 | 3D Model v1 & Workflow: 
 
-3D model build; 3D model refinement; run the whole workflow; build the prototype on UI,backend 
+1. The first step of model optimization.
+2. Unity prototype created.
+3. Get the entire pipeline running.
 
 ## M3 | build basic scenery : 
 
-Use the game engine-unity to build an basic scene based on the 3D model 
+1.Use the game engine-unity to build an basic scene based on the 3D model;
+2.Do some basic game logic
 
 ## M4 | Interaction Layer: 
 
-NPC/things interact Some interesting games integrated in the game model do some tests 
+1. NPC&things interact Some interesting games integrated in the game model
+2. The model is further compressed.
 
-## M5 | build WebGL: 
+## M5 | Prepare the release work and optimize it: 
 
-WebGL demo deployed; do some docs and functional tests.
+1.WebGL demo deployed
+2.Do some development docs and functional tests.
+3.Optimize the shortcomings
 
 ## M6 | Performance & Integration: 
 
-Unity integrates; do integration tests.
+1.Unity integrates
+2.Do integration tests.
+3.Optimize the shortcomings
 
