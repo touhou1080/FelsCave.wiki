@@ -10,7 +10,7 @@ Oct.9
 ## Agenda
 
 1. Align Sprint goals & acceptance criteria.
-2. Project Board setup & column/view conventions.
+2. Project Board setup & view conventions.
 3. Break down 5 work packages & assign owners.
 4. Risks & dependencies check.
 
