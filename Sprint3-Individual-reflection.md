@@ -11,8 +11,7 @@
 * **Improved Traceability:** Established clear links between PBIs&Issues&Commits, enabling us to quickly audit the entire process from decision to implementation.
 * **Role Clarity:** Clarified the Assignee, Milestone, Size, Estimate, and Status for each PBI, effectively reducing confusion over task ownership.
 * **Standardized Meeting Records:** Created uniform templates for Tutor, Stakeholder, and internal Team meetings, ensuring updates are consistent and easily searchable.
-* **Risk-Aware Task Design (#23):** For task #23 ("Add mural description, guide narration, and cave background story"), I wrote forward-thinking Acceptance Criteria (AC). These criteria allowed the task to be tested even without the final text from the stakeholder (Mem). This decoupled design ensured that feature development (the related game logic path) was not blocked by content delivery delays, and the logic was implemented and tested as planned.
-* **The unity test went smoothly:**I tested the logic of the unity-related implementation.
+* **The unity test went smoothly:**I tested the logic and effect of the unity-related implementation.
 
 
 ## _What Could Have Gone Better_
