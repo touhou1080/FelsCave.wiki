@@ -3,28 +3,60 @@
 
 # Sprint 3 — Personal Retrospective
 
+---
+## **Zhongwei Zhang**
+
+### _What Went Well_
+- **Dialogue System Understanding:** Learned the basic principles of dialogue tree construction and how branching dialogues can be structured in Unity.  
+- **Outline Shader Implementation:** Successfully created an outline effect using Shader Graph, improving familiarity with material and rendering pipelines.  
+- **Improved Unity Proficiency:** Became more confident and efficient in using Unity’s interface(such as Editor and Rendering Setting) and tools during this sprint.
+
+### _What Could Have Gone Better_
+- **Lighting Adjustment:** Spent more time than expected fine-tuning lighting parameters due to limited prior experience.  
+- **Unsuccessful Texture Experiment:** Attempted to adjust texture brightness to improve scene visibility, but the approach was ineffective.  
+- **Redundant Dialogue Tree Development:** Tried to build a dialogue tree system from scratch before realizing that there is reliable open-source frameworks already.
+
+### _What I Could Try Differently Next Time_
+- **Enhance Shader Graph Expertise:** Deepen understanding of Shader Graph to better optimize custom outline and lighting effects.  
+- **Adopt Efficient Asset Management:** Explore Git LFS or other version control solutions(such as Plastic) suitable for large Unity assets to improve workflow efficiency.
+
+---
+
 ## Xinyu Yang
 ## _What Went Well_
 
 * **Project Board Consolidation:** Successfully migrated scattered Product Backlog Items (PBIs) and Milestones into a single GitHub Project ("Team Planning"), providing the team with a single source of truth for project scope and status.
-* **Clearer Workflow:** Introduced a 4-stage status workflow ("Ready for Consideration", "Ready for Refinement", "Ready for Implementation", "Done"), which made the grooming and hand-off processes more explicit and standardized.
+* **Clearer Workflow:** Introduced a 4-stage status workflow ("Ready for Consideration", "Ready for Refinement", "Ready for Implementation", "Done"), which made the processes more explicit and standardized.
 * **Improved Traceability:** Established clear links between PBIs&Issues&Commits, enabling us to quickly audit the entire process from decision to implementation.
 * **Role Clarity:** Clarified the Assignee, Milestone, Size, Estimate, and Status for each PBI, effectively reducing confusion over task ownership.
 * **Standardized Meeting Records:** Created uniform templates for Tutor, Stakeholder, and internal Team meetings, ensuring updates are consistent and easily searchable.
 - **The unity test:** I tested the logic and effect of the unity-related implementation.
 
-
 ## _What Could Have Gone Better_
 
-* **Status Noise:** I moved the same card across multiple columns in a short period. This created "noise" in the status signal and may have confused other team members about the true state of the task.
+* **Status Noise:**As it was my first time using it, I was not familiar with the github project section, so I moved the same card across multiple columns in a short period. This created "noise" in the status signal and may have confused other team members about the true state of the task.
 
 ## _What I Could Try Differently Next Time_
 
 **Tighten the Workflow:**
-  * **Regulate Status Changes:** Limit arbitrary card movement. Only move cards when a substantive state change occurs, and add a brief note (e.g., in a comment) when doing so.
+  * **Regulate Status Changes:** Limit arbitrary card movement. Only move cards when a substantive state change occurs.
 
 **Further study of unity skills**
-  * **Develop animation effects:** The next sprint will try to help develop animation effects
+  * **Develop animation effects:** The next sprint I will try to help develop animation effects
+
+---
+
+## **Dongkai Wang**
+
+### _What Went Well_
+I successfully completed the texture baking process for the vertex-colored model and carried out initial optimization. The mural section uses high-resolution materials and high-poly models, while the rock areas use lower-resolution textures. In addition, I reviewed my previous knowledge of shaders and became more familiar with some of Blender’s basic operations. I also gained a better understanding of the OBJ file format.
+
+### _What Could Have Gone Better_
+The seams between the segmented parts of the model were not handled very well, and the overall material appeared slightly too dark. These issues should have been addressed during my workflow.
+
+### _What I Could Try Differently Next Time_
+When encountering problems, I should communicate with my teammates in a timely manner and work together to find solutions instead of being overly confident in solving them on my own.
+
 
 ---
 
@@ -32,9 +64,9 @@
 ## _What went well_
 In this sprint, my main task was to make a CARE principle alignment plan. During the making process, I seriously learned what the principles represent, and carefully design the goals and reflective questions as well as practice suggestions. Plan is detailed and my teammates are willing to abide by it when they are doing their own parts of task. I believe this plan could make our work better benefit the indigenous community.
 ## _What could have gone better_
-The making of CARE plan is too late since we had already finished a large amount of work before making of this plan. This let the beginning of our team's work have a little bit deviation from the CARE principle.
+Mem told us it was too late to put this CARE principle into practice (during sprint3 week1) since we had already finished a large amount of work before making of this plan. This let the beginning of our team's work have a little bit deviation from the CARE principle.
 ## _What I Could Try Differently Next Time_
-next sprint we must comprehensively comply with the CARE principles when we make our work. besides, maybe I can try to do more work related to software developing and 3D modelling which could allow me learn more practical programming skills, though making CARE plan is a great job.
+next sprint we will comprehensively comply with the CARE principles when we make our work. besides, maybe I can try to do more work related to software developing and 3D modelling which could allow me learn more practical programming skills, though making CARE plan is a great job.
 
 ---
 
@@ -44,7 +76,7 @@ Communicate with stakeholder to get what they are satisfied, what they want to s
 So we optimise the cave model to get a higher resolution texture, a more suitablt vertex count.
 Appending a surrounding scene about the sea and islands, as a introduction to the cave exploration.
 ## _What could have gone better_
-A more appropriate division of labor
+Further reduce the size of the model
 ## _What I Could Try Differently Next Time_
 Integrating the perspective of tourists during the development process
 
@@ -75,33 +107,6 @@ At the beginning, I spent too much time resolving version conflicts and understa
 
 Next sprint, I will start testing builds earlier and focus on optimizing file size for mobile devices. I also plan to explore Unity Play or cloud hosting to make sharing my WebGL projects easier and more efficient.
 
----
-## **Zhongwei Zhang**
-
-### _What Went Well_
-- **Dialogue System Understanding:** Learned the basic principles of dialogue tree construction and how branching dialogues can be structured in Unity.  
-- **Outline Shader Implementation:** Successfully created an outline effect using Shader Graph, improving familiarity with material and rendering pipelines.  
-- **Improved Unity Proficiency:** Became more confident and efficient in using Unity’s interface(such as Editor and Rendering Setting) and tools during this sprint.
-
-### _What Could Have Gone Better_
-- **Lighting Adjustment:** Spent more time than expected fine-tuning lighting parameters due to limited prior experience.  
-- **Unsuccessful Texture Experiment:** Attempted to adjust texture brightness to improve scene visibility, but the approach was ineffective.  
-- **Redundant Dialogue Tree Development:** Tried to build a dialogue tree system from scratch before realizing that there is reliable open-source frameworks already.
-
-### _What I Could Try Differently Next Time_
-- **Enhance Shader Graph Expertise:** Deepen understanding of Shader Graph to better optimize custom outline and lighting effects.  
-- **Adopt Efficient Asset Management:** Explore Git LFS or other version control solutions(such as Plastic) suitable for large Unity assets to improve workflow efficiency.
 
 
----
 
-## **Dongkai Wang**
-
-### _What Went Well_
-I successfully completed the texture baking process for the vertex-colored model and carried out initial optimization. The mural section uses high-resolution materials and high-poly models, while the rock areas use lower-resolution textures. In addition, I reviewed my previous knowledge of shaders and became more familiar with some of Blender’s basic operations. I also gained a better understanding of the OBJ file format.
-
-### _What Could Have Gone Better_
-The seams between the segmented parts of the model were not handled very well, and the overall material appeared slightly too dark. These issues should have been addressed during my workflow.
-
-### _What I Could Try Differently Next Time_
-When encountering problems, I should communicate with my teammates in a timely manner and work together to find solutions instead of being overly confident in solving them on my own.
