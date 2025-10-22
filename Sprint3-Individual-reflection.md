@@ -79,3 +79,20 @@ At the beginning, I spent too much time resolving version conflicts and understa
 ## _What I Could Try Differently Next Time_
 
 Next sprint, I will start testing builds earlier and focus on optimizing file size for mobile devices. I also plan to explore Unity Play or cloud hosting to make sharing my WebGL projects easier and more efficient.
+
+---
+## **Zhongwei Zhang**
+
+### _What Went Well_
+- **Dialogue System Understanding:** Learned the basic principles of dialogue tree construction and how branching dialogues can be structured in Unity.  
+- **Outline Shader Implementation:** Successfully created an outline effect using Shader Graph, improving familiarity with material and rendering pipelines.  
+- **Improved Unity Proficiency:** Became more confident and efficient in using Unity’s interface(such as Editor and Rendering Setting) and tools during this sprint.
+
+### _What Could Have Gone Better_
+- **Lighting Adjustment:** Spent more time than expected fine-tuning lighting parameters due to limited prior experience.  
+- **Unsuccessful Texture Experiment:** Attempted to adjust texture brightness to improve scene visibility, but the approach was ineffective.  
+- **Redundant Dialogue Tree Development:** Tried to build a dialogue tree system from scratch before realizing that there is reliable open-source frameworks already.
+
+### _What I Could Try Differently Next Time_
+- **Enhance Shader Graph Expertise:** Deepen understanding of Shader Graph to better optimize custom outline and lighting effects.  
+- **Adopt Efficient Asset Management:** Explore Git LFS or other version control solutions(such as Plastic) suitable for large Unity assets to improve workflow efficiency.
