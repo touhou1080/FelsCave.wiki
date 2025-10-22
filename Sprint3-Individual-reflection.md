@@ -11,7 +11,7 @@
 * **Improved Traceability:** Established clear links between PBIs&Issues&Commits, enabling us to quickly audit the entire process from decision to implementation.
 * **Role Clarity:** Clarified the Assignee, Milestone, Size, Estimate, and Status for each PBI, effectively reducing confusion over task ownership.
 * **Standardized Meeting Records:** Created uniform templates for Tutor, Stakeholder, and internal Team meetings, ensuring updates are consistent and easily searchable.
-- **The unity test went smoothly:** I tested the logic and effect of the unity-related implementation.
+- **The unity test:** I tested the logic and effect of the unity-related implementation.
 
 
 ## _What Could Have Gone Better_
