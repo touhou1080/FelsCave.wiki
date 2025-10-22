@@ -16,15 +16,14 @@ Oct-9
 3. Break down 5 work packages & assign owners.
 4. Risks & dependencies check.
 
-## Action Items (Meeting Decisions)
+## Meeting Decisions
 
-| ID   | Task                                                         | Key Outputs                                                  | Acceptance Criteria                                          | Assignees                               |
-| ---- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | --------------------------------------- |
-| 1    | Create GitHub **Project Board**                              | Create project; add fields; import issues; set labels & milestones & automation. | A single view that **clearly shows current project status** with owners and filters. | Xinyu Yang                              |
-| 2    | Improve cave visuals (materials & performance) and ensure mural visibility. | replace hi-res materials; basic performance check. | **Mural is clearly visible**; **materials are high resolution**. | Honyyue Yu; Dongkai Wang                |
-| 3    | Draft **CARE alignment** plan. | Create doc: CARE → decision → open questions; include examples from current build. | **Completed CARE document** linked to project context with question list. | Yuxi Liu                                |
-| 4    | Import **high-res texture** for first mural (Chief) and validate in scene. | Gather asset → import to Unity → bind material & scale → readability test (1–3 m). | **Chief mural is clearly readable** (clarity screenshot included). | Hongyue Yu; Dongkai Wang                |
-| 5    | Add mural description, guide narration, cave background story. If text not available this week, implement logic & placeholders. | Trigger zones & UI panel; subtitle pipeline; ScriptableObject content; placeholder fallback. | **Narrative logic implemented** and content is swappable; demo video attached. | Zhongwei Zhang; Jianing Liu; Xinyu Yang |
+| ID | Task | Key Outputs | Acceptance Criteria | Assignees |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | Create and Maintain GitHub **Project Board** | 1. Structured Project Board.<br>2. Standardized meeting records. | 1. Board can clearly display the current progress of the project.<br>2. The tutor, stakeholder, and group meeting updates are recorded. | Xinyu Yang |
+| 2 | Add Narrative Logic (Mural description, guide narration, cave background story) | 1. Trigger zones and UI logic.<br>2. (If text not provided) Implement game logic. | 1. The relevant game logic is implemented.<br>2. The relevant game logic is tested. | Zhongwei Zhang; Jianing Liu; Xinyu Yang |
+| 3 | Import **High-Res Texture** (Chief Mural) | 1. 4K+ source file imported to Unity.<br>2. Material applied. | 1. The chief picture can be seen.<br>2. Source $\geq$ 4K; Unity importer uses correct compression for target platform. | Hongyue Yu; Dongkai Wang |
+| 4 | Verify WebGL Publishing | 1. A WebGL build of the current high-res model. | 1. Publish the current high-res model to the web version.<br>2. Verify whether it can run on the web page. | Xinyu Yang |
 
 ## Definition of Done
 
