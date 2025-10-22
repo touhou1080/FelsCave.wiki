@@ -1,9 +1,4 @@
 
-***
-
-# Sprint 3 — Personal Retrospective
-
----
 ## **Zhongwei Zhang**
 
 ### _What Went Well_
