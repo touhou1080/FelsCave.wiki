@@ -95,3 +95,17 @@ Next sprint, I will start testing builds earlier and focus on optimizing file si
 ### _What I Could Try Differently Next Time_
 - **Enhance Shader Graph Expertise:** Deepen understanding of Shader Graph to better optimize custom outline and lighting effects.  
 - **Adopt Efficient Asset Management:** Explore Git LFS or other version control solutions(such as Plastic) suitable for large Unity assets to improve workflow efficiency.
+
+
+---
+
+## **Dongkai Wang**
+
+### _What Went Well_
+I successfully completed the texture baking process for the vertex-colored model and carried out initial optimization. The mural section uses high-resolution materials and high-poly models, while the rock areas use lower-resolution textures. In addition, I reviewed my previous knowledge of shaders and became more familiar with some of Blender’s basic operations. I also gained a better understanding of the OBJ file format.
+
+### _What Could Have Gone Better_
+The seams between the segmented parts of the model were not handled very well, and the overall material appeared slightly too dark. These issues should have been addressed during my workflow.
+
+### _What I Could Try Differently Next Time_
+When encountering problems, I should communicate with my teammates in a timely manner and work together to find solutions instead of being overly confident in solving them on my own.
