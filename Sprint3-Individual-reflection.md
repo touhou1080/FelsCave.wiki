@@ -62,3 +62,20 @@ In this sprint, I was mainly responsible for the UI interaction part in Unity. I
 Some UI elements still lacked transition effects or animation feedback, which made interactions feel slightly abrupt. Additionally, the dialogue system could be further improved to better synchronize player control states during the conversation.
 ## _What I Could Try Differently Next Time_
 Collaborate more closely with the modeling team to ensure consistent lighting and presentation between models and UI pop-ups.
+
+---
+
+
+## **Yam Lau**
+
+## _What went well_
+
+In this sprint, my main task was to import and publish a 3D cave model built from Reality Scan into Unity, and make it accessible on both computer and mobile browsers through WebGL. During the process, I learned how to manage Unity packages, fix build errors, and use Python to host a local web server. After troubleshooting multiple compiler and networking issues, I successfully ran the model in browser and verified it on my phone. This task helped me gain hands-on experience with Unity build systems, web deployment, and basic networking concepts.
+
+## _What could have gone better_
+
+At the beginning, I spent too much time resolving version conflicts and understanding Unity’s build settings. The WebGL support module installation failed several times, and I only realized later that it needed to be installed as an additional module from Unity Hub. Also, the mobile version kept reloading because the build was too large, which could have been avoided with earlier optimization.
+
+## _What I Could Try Differently Next Time_
+
+Next sprint, I will start testing builds earlier and focus on optimizing file size for mobile devices. I also plan to explore Unity Play or cloud hosting to make sharing my WebGL projects easier and more efficient.
