@@ -7,14 +7,10 @@ Oct-9
 
 - Align this week’s deliverables and ownership.
 - Set up a GitHub Project Board for a unified view of progress.
-- Lock dependencies (Mem and Cris’s text) and define fallbacks.
 
 ## Agenda
 
-1. Align Sprint goals & acceptance criteria.
-2. Project Board setup & view conventions.
-3. Break down 5 work packages & assign owners.
-4. Risks & dependencies check.
+1. Break down 4 work packages & assign owners.
 
 ## Meeting Decisions
 
