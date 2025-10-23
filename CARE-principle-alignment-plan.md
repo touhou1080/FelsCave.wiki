@@ -7,7 +7,7 @@ This plan outlines how our project aligns with the CARE Principles for Indigenou
 **Goal:**  
 Ensure that the data and outputs from the project provide tangible benefits for Indigenous communities, not just academic or technical gains.
 
-**Design decisions / practices:**  
+**Design recommendations:**  
 - Co-design the reconstruction goals with relevant Indigenous custodians or community elders.  
 - Prioritize outcomes that support cultural preservation, education, or intergenerational knowledge sharing.  
 - Provide accessible copies of the digital assets (e.g., 3D model, VR experience) to the Indigenous community for their own cultural use.  
@@ -23,7 +23,7 @@ Ensure that the data and outputs from the project provide tangible benefits for 
 **Goal:**  
 Recognize and uphold Indigenous peoples’ rights to control how their cultural data is collected, stored, shared, and represented.
 
-**Design decisions / practices:**  
+**Design recommendations:**  
 - Obtain informed consent for every data collection activity (e.g., 3D scans, images, sound recordings).  
 - Ensure that Indigenous representatives can approve how the reconstructed site is visualized or published.  
 - Establish clear data governance protocols specifying who can access, modify, or disseminate the data.  
@@ -39,7 +39,7 @@ Recognize and uphold Indigenous peoples’ rights to control how their cultural 
 **Goal:**  
 Maintain ethical, transparent, and reciprocal relationships throughout the project; build local capacity where possible.
 
-**Design decisions / practices:**  
+**Design recommendations:**  
 - Employ community consultation throughout the lifecycle — not just at the beginning.  
 - Acknowledge traditional custodianship in all publications and project materials.  
 - Include local Indigenous people in technical roles (e.g., training in 3D scanning or VR tools).  
@@ -55,7 +55,7 @@ Maintain ethical, transparent, and reciprocal relationships throughout the proje
 **Goal:**  
 Ensure that cultural sensitivity, dignity, and respect are central to all uses of the data and representations.
 
-**Design decisions / practices:**  
+**Design recommendations:**  
 - Implement cultural protocols for viewing or distributing digital content (e.g., restricted access to sacred areas).  
 - Evaluate potential harms of making certain data public — consider privacy, misrepresentation, or cultural appropriation.  
 - Include Indigenous ethical review as part of the project’s approval process.  
