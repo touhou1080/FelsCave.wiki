@@ -68,7 +68,7 @@ Ensure that cultural sensitivity, dignity, and respect are central to all uses o
 
 ## **Summary Table**
 
-| CARE Principle | Design Focus | Example Questions |
+| CARE Principle | Design Focus | Main Questions |
 |----------------|---------------|-------------------|
 | **Collective Benefit** | Co-design for shared outcomes | Who benefits? How does it empower the community? |
 | **Authority to Control** | Consent, governance, approval | Who decides what can be shared? Who holds data rights? |
