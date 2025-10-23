@@ -21,6 +21,3 @@ Oct-9
 | 3 | Import **High-Res Texture** (Chief Mural) | 1. 4K+ source file imported to Unity.<br>2. Material applied. | 1. The chief picture can be seen.<br>2. Source $\geq$ 4K; Unity importer uses correct compression for target platform. | Hongyue Yu; Dongkai Wang |
 | 4 | Verify WebGL Publishing | 1. A WebGL build of the current high-res model. | 1. Publish the current high-res model to the web version.<br>2. Verify whether it can run on the web page. | Yam Lau |
 
-## Definition of Done
-
-- Acceptance checklist ticked inside the Issue with evidence links.
