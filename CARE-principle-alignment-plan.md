@@ -1,4 +1,3 @@
-# CARE Principles Alignment Plan — 3D Cultural Reconstruction Project
 
 This plan outlines how our 3D reconstruction project aligns with the **CARE Principles for Indigenous Data Governance**.  
 It translates each principle into concrete, actionable steps integrated into our **technical workflow**, ensuring cultural integrity, shared benefit, and long-term community partnership.
