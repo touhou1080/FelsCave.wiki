@@ -377,11 +377,11 @@ The project team's basic game model made in Unity is perfect.
 - Keep the **boat-ride idea**, but it is **secondary**. The cave scene must be **stable and high quality** first.
 
 ## Agenda
-- Prepare a **Next-Semester Optimisation Plan**:
-  1) **Game flow & triggers**,  
-  2) **UI content & readability**,  
-  3) **Visual quality & performance**,  
-  4) **Bug fixes & QA**.
+Prepare a **Next-Semester Optimisation Plan**:
+- **Game flow & triggers**,  
+- **UI content & readability**,  
+- **Visual quality & performance**,  
+- **Bug fixes & QA**.
 
 ## Discussion Points
 - **Game Logic** 
