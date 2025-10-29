@@ -393,7 +393,7 @@ The project team's basic game model made in Unity is perfect.
 
 | Action                                                                 | Responsible                 | Due Date              |
 | ---------------------------------------------------------------------- | --------------------------- | --------------------- |
-| **Game Logic:** Simplify triggers; check guide-to-mural path (navmesh, waypoints, collisions).        |  Project Team         | Week 1 Next Semester  |
-| **UI:** Short, clear captions; check **font size** and **contrast**; time the **subtitles** well.|  Project Team                  | Week 1 Next Semester  |
-| **Visual Quality:** Lighting pass for murals; add **LODs**, **occlusion culling**, and **texture streaming**; consider **light baking**.|  Project Team          | Week 1 Next Semester  |
-| **Boat Prelude:** keep optional until cave scene is polished.|  Project Team          | Week 1 Next Semester  |
+| **Game Logic:** Simplify triggers; check guide-to-mural path (navmesh, waypoints, collisions).        |  Project Team         | Next Semester  |
+| **UI:** Short, clear captions; check **font size** and **contrast**; time the **subtitles** well.|  Project Team                  | Next Semester  |
+| **Visual Quality:** Lighting pass for murals; add **LODs**, **occlusion culling**, and **texture streaming**; consider **light baking**.|  Project Team          | Next Semester  |
+| **Boat Prelude:** keep optional until cave scene is polished.|  Project Team          | Next Semester  |
