@@ -26,6 +26,7 @@
 
 2. Give us an idea about how to manage the project easily and conveniently.
 
-
+# Sprint 3 Week 3
+1. Check out the results of our sprint3
 
 
