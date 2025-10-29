@@ -358,4 +358,42 @@ The project team's basic game model made in Unity is perfect.
 | Park the **boat-ride prelude** concept in note (scope after cave scene) | Project Team & Stakeholders | End of Sprint 3  |
 
 
+<a id="sprint-3-week-3"></a>
+### Week 3
 
+**Location:** HIVE (ANU)  
+**Attendance:** Stakeholders (Ash, Mem), Project Team
+
+## What Results Has Our Team Delivered
+- The **high-resolution cave model** is now **working with the game logic**.
+- **Murals are clear** in the scene. When visitors click a hotspot, an **HD mural image** and **short text** appear.
+- The **dialogue system** is live. Visitors can talk with the **guide NPC**. The guide can **lead visitors to a mural**.
+- A **boat model** runs **outside the cave** as a **prototype** for a future boat-ride intro.
+
+> Note: We still need a **lighting/material pass** for best mural reading. We also need **performance tuning** on the target PC.
+
+## Feedback from the Client (Ash, Mem)
+- Very positive. The client said we did **great work**. They want us to **focus on optimisation and polish next semester**.
+- Keep the **boat-ride idea**, but it is **secondary**. The cave scene must be **stable and high quality** first.
+
+## Agenda
+- Prepare a **Next-Semester Optimisation Plan**:
+  1) **Game flow & triggers**,  
+  2) **UI content & readability**,  
+  3) **Visual quality & performance**,  
+  4) **Bug fixes & QA**.
+
+## Discussion Points
+- **Game Logic** 
+- **UI**
+- **Visual Quality**
+- **Boat Prelude**
+
+## Action Items
+
+| Action                                                                 | Responsible                 | Due Date              |
+| ---------------------------------------------------------------------- | --------------------------- | --------------------- |
+| **Game Logic:** Simplify triggers; check guide-to-mural path (navmesh, waypoints, collisions).        |  Project Team         | Week 1 Next Semester  |
+| **UI:** Short, clear captions; check **font size** and **contrast**; time the **subtitles** well.|  Project Team                  | Week 1 Next Semester  |
+| **Visual Quality:** Lighting pass for murals; add **LODs**, **occlusion culling**, and **texture streaming**; consider **light baking**.|  Project Team          | Week 1 Next Semester  |
+| **Boat Prelude:** keep optional until cave scene is polished.|  Project Team          | Week 1 Next Semester  |
