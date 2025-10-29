@@ -18,7 +18,7 @@
 ## Sprint 1
 
 <a id="sprint-1-week-1"></a>
-### Week 1
+### Sprint 1-Week 1
 
 **Location:** HIVE
 
@@ -46,7 +46,7 @@
 ------
 
 <a id="sprint-1-week-2"></a>
-### Week 2
+### Sprint 1-Week 2
 
 **Location:** HIVE
 
@@ -76,7 +76,7 @@
 ------
 
 <a id="sprint-1-week-3"></a>
-### Week 3
+### Sprint 1-Week 3
 
 **Location:** HIVE
 
@@ -121,7 +121,7 @@
 ## Sprint 2
 
 <a id="sprint-2-week-1"></a>
-### Week 1
+### Sprint 2-Week 1
 
 **Location:** HIVE
 
@@ -166,7 +166,7 @@ The content the project team have worked on has already gotten off to a good sta
 ------
 
 <a id="sprint-2-week-2"></a>
-### Week 2
+### Sprint 2-Week 2
 
 **Location:** HIVE
 
@@ -209,7 +209,7 @@ The project team's basic game model made in Unity is perfect.
 
 
 <a id="sprint-2-week-3"></a>
-### Week 3
+### Sprint 2-Week 3
 
 **Location:** HIVE (ANU)  
 **Attendance:** Stakeholder (Mem Wilson), Project Team  
@@ -276,7 +276,7 @@ The project team's basic game model made in Unity is perfect.
 ## Sprint 3
 
 <a id="sprint-3-week-1"></a>
-### Week 1
+### Sprint 3-Week 1
 
 **Location:** HIVE (ANU)
  **Attendance:** Stakeholder (Ash), Project Team
@@ -318,7 +318,7 @@ The project team's basic game model made in Unity is perfect.
 ------
 
 <a id="sprint-3-week-2"></a>
-### Week 2
+### Sprint 3-Week 2
 
 **Location:** HIVE (ANU)
  **Attendance:** Stakeholders (Ash, Chris, Mem), Project Team
@@ -359,7 +359,7 @@ The project team's basic game model made in Unity is perfect.
 
 
 <a id="sprint-3-week-3"></a>
-### Week 3
+### Sprint 3-Week 3
 
 **Location:** HIVE (ANU)  
 **Attendance:** Stakeholders (Ash, Mem), Project Team
