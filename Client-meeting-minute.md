@@ -370,7 +370,7 @@ The project team's basic game model made in Unity is perfect.
 - The **dialogue system** is live. Visitors can talk with the **guide NPC**. The guide can **lead visitors to a mural**.
 - A **boat model** runs **outside the cave** as a **prototype** for a future boat-ride intro.
 
-> Note: We still need a **lighting/material pass** for best mural reading. We also need **performance tuning** on the target PC.
+We still need a **lighting pass** for best mural reading. We also need **performance tuning** on the target PC.
 
 ## Feedback from the Client (Ash, Mem)
 - Very positive. The client said we did **great work**. They want us to **focus on optimisation and polish next semester**.
