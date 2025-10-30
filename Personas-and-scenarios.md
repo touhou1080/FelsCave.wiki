@@ -13,7 +13,7 @@ On his phone, he browses a clean overview: the cave’s history, conservation ti
 A few days later, David visits the museum. Scanning his QR at the 3D tour kiosk, the immersive experience loads instantly on a large display (and can hand off to his mobile via local Wi-Fi). A friendly NPC guide—a local historian—greets him and outlines recommended paths. As David navigates the virtual cave with the controller, highlighted murals softly glow. Tapping a hotspot opens info cards with concise history, high-res mural crops, and an optional voice-over by the NPC.
 
 To deepen engagement, the kiosk includes mini-challenges: aligning fragments of a faded mural to reconstruct its original composition, or answering a quick quiz that unlocks bonus commentary. Lighting controls (headlamp/ambient) help David see fine details without glare. When he’s done, he exports a postcard screenshot of his favorite viewpoint; the kiosk prints a small keepsake and sends a sharable link to his phone. David leaves satisfied—he couldn’t enter the cave physically, but he gained a rich, respectful understanding of its heritage.
-### Persona 2: Scholar / Archaeological Researcher —— Dr. Chen
+### Persona 2: Archaeological Researcher —— Dr. Chen
 
 Age: 35–60
 Technical Skills: Moderate familiarity with web platforms and professional software
