@@ -1,26 +1,17 @@
-1. Insufficient access to high-performance computing resources required for photogrammetry processing.  
-   - **Method:** The stakeholder said that we may use the resources of the library. They can also provide us with a built 3D model. We will verify this model.
-
-2. Dataset updates are challenging due to the cave entrance collapse, preventing further image acquisition.  
-   - **Method:** The technician of the stakeholder said that the dataset is good enough, so it may not be a problem at present.
-
-3. Insufficient ground-level image datasets, which may reduce reconstruction accuracy.  
-   - **Method:** The stakeholder can provide us with a built 3D model. We will verify this model.
-
-4. Unity WebGL exhibits performance constraints on mobile devices, leading to potential lag or poor user experience.  
-   - **Method:** We will run through the whole workflow in Sprint 2 to test the performance.
-
-5. The current model size is too large, potentially causing issues with importing into Blender or Maya and making further modifications challenging.  
-   - **Method:** We will run through the whole workflow in Sprint 2 to test.
-
-6. Stakeholders request VR experience on mobile devices, which may face technical limitations and performance risks.  
-   - **Method:** We will test the feasibility in Sprint 3 and ask stakeholders again to check the requirement.
-
-7. In the Unity scene, a local Indigenous model needs to be added, but relevant assets may not be available, requiring us to build the model ourselves.  
-   - **Method:** We will search for open-source or licensed assets first, and if none are suitable, we will consider creating a simplified custom model.
-
-8. In the Unity scene, the ground texture needs to be completed since the photos did not capture it, which may lead to unnatural transitions or inconsistent materials.  
-   - **Method:** We will use texture blending and procedural tools to smooth the transition, and test different approaches to achieve visual consistency.
-
-9. Team members are not very familiar with Unity development, which may result in insufficient standard documentation and communication issues.  
-   - **Method:** We will establish clear documentation standards (scene naming, script storage, testing guidelines) and hold regular sync meetings to reduce misalignment.
+| ID | Risk title | Level | Status | Key triggers or indicators | Mitigation actions | Acceptance criteria |
+|---|---|---|---|---|---|---|
+| R1 | Photogrammetry compute capacity is insufficient | — | Closed | Switch to stakeholder supplied master model | Not applicable | Not applicable |
+| R2 | Dataset refresh is blocked by site access limits | — | Closed | Stakeholder confirmed dataset is sufficient | Not applicable | Not applicable |
+| R3 | Missing ground detail reduces visual consistency | Low | Open | Noticeable seams or harsh transitions on floor materials | Procedural blending, matched material sets, targeted retopology where required | Floor areas show consistent albedo and roughness with no visible seams under standard exposure settings |
+| R4 | Target platform performance and memory are uncertain for WebGL and desktop build | High | Open | Frame drops, stutter, high memory spikes, long load times | Mesh slicing, levels of detail, texture compression, light baking, streaming, platform benchmarks | Desktop build achieves at least 60 frames per second at 1080p, WebGL build achieves at least 30 frames per second at 720p, peak memory under defined budget, initial load below 10 seconds |
+| R5 | Asset pipeline and runtime memory pressure | High | Open | Failure to import or merge, editor crashes, out of memory at runtime | Asset segmentation, instancing, atlasing, texture paging, streaming packs, strict budgets | Scene loads reliably, no import failures, runtime memory stays within budget during a five minute guided tour |
+| R8 | Ground and material transitions feel unnatural | Medium | Open | User comments on visual mismatch, screenshots show inconsistent shading | Unified lighting calibration, material remaster, secondary light probes | User review shows no readability complaints on material transitions in two consecutive demos |
+| R9 | Team experience and documentation quality | Low | Open | Inconsistent scene naming, missing readme, repeated integration friction | Coding standards, scene and prefab conventions, short design notes per feature | Repository passes checklist for structure and documentation, new contributor can run the project in under 30 minutes |
+| R10 | Mural readability depends on lighting and materials | Medium to High | Open | Low contrast text, glare on mural areas, blurry textures | Local lighting pass, tuned exposure, high resolution mural import, font and contrast guidelines | Minimum body text size 24 pixels, contrast ratio at least 4.5 to 1, mural images render clearly when the camera is within two meters |
+| R11 | Narrative content dependency from stakeholders | Medium | Open | Late delivery of descriptions or dialogue blocks | Placeholder content with clear hooks, content deadlines, versioned content list | All narrative assets for the first mural are delivered and integrated by the agreed milestone without blocking development |
+| R12 | Licensing and CARE compliance | High | Open | Unverified asset sources, missing attribution, unclear usage permissions | Asset ledger with source and license, contributor credits, usage and permissions statement, pre release audit | Ledger complete, attributions present, CARE alignment note included in final build documentation |
+| R13 | Scope creep from the boat ride prelude concept | Medium | Open | Time spent on prelude reduces capacity for core cave polish | Keep concept in backlog, start only after core quality gates are met | Prelude work begins only after core scene hits performance and readability gates defined in R4 and R10 |
+| R14 | Navigation and collision stability for guide to mural path | Medium | Open | Guide stuck, missed waypoints, pathfinding jitter | NavMesh baking, waypoint verification, collision filtering, automated path tests | Three consecutive successful guide runs from spawn to mural with zero collisions on the target machine |
+| R15 | Repository size and large binary management | Medium | Open | Push failures, quota issues, slow clones | Use Git LFS, split packs by module, binary file locking policy, artifact storage outside the main repo | Repository size stays under the agreed threshold, clone time under ten minutes on campus network |
+| R16 | Hardware and venue variability | Medium | Open | Different results between HIVE machines and external devices | Define minimum and recommended specs, multi device test matrix, settings presets | Passes smoke tests on three representative machines that match the minimum spec, with documented settings |
+| R17 | Build pipeline reliability | Medium | Open | Build breaks, missing resources, inconsistent outputs | Continuous integration templates, deterministic build steps, post build smoke test checklist | Both desktop and WebGL builds succeed from a clean checkout, smoke tests for load, first interaction, and memory peak all pass |
