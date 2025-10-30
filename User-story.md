@@ -1,6 +1,6 @@
 ### Basic Browsing Features
 
-**Visitor **
+**Visitor**
 
 1. Clickable Info Cards (MVP)
 As a visitor, I want to click on a cave painting to see a short story, zoomable image, and optional audio narration with captions, so that I can easily learn about its history and meaning.
