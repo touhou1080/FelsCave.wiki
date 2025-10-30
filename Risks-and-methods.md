@@ -1,3 +1,5 @@
+### Risks and methods
+
 | ID | Risk title | Level | Status | Key triggers or indicators | Mitigation actions | Acceptance criteria |
 |---|---|---|---|---|---|---|
 | R1 | Photogrammetry compute capacity is insufficient | — | Closed | Switch to stakeholder supplied master model | Not applicable | Not applicable |
