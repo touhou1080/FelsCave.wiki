@@ -1,25 +1,29 @@
-# Sprint 1
-1. Complete documentation, and the study of theories and tools.
-2. Technical validation: start 3d reconstruction.(Try various photogrammetry softwares)
+### **Sprint 1 – Foundation & Technical Validation**
+- Finalise initial documentation, personas, and project plan.  
+- Study photogrammetry theory and test multiple reconstruction tools.  
+- Generate the first rough 3D model of the cave.  
 
-# Sprint 2
-1. The first step of model optimization.
-2. Unity prototype created.
-3. Get the entire pipeline running.
+### **Sprint 2 – Pipeline Integration & Prototype**
+- Standardise model-processing parameters.  
+- Create a working Unity prototype and import the low-resolution cave.  
+- Validate the complete capture-to-Unity pipeline.  
 
-# Sprint 3
-1. Generate multiple versions of the models (low/medium/high resolution).
-2. Unity Integration.
+### **Sprint 3 – Model Quality & Unity Integration**
+- Produce low-, medium-, and high-resolution models.  
+- Optimise mesh quality and simplify geometry.  
+- Integrate models into Unity and test performance balance.  
 
-# Sprint 4
-1. Implement basic Unity frontend interaction features.
-2. Integrate backend functions required for interaction.
-3. Test and debug Unity integration.
+### **Sprint 4 – Core Interactions & Logic**
+- Implement basic Unity UI and interaction features (e.g., dialogue, object triggers).  
+- Integrate necessary backend functions for interaction.  
+- Conduct functional debugging within Unity.  
 
-# Sprint 5
-1. Build Unity project for WebGL.
-2. Deploy demo to the web server.
+### **Sprint 5 – Web Deployment & Documentation**
+- Build the Unity project for WebGL.  
+- Deploy a working demo to the web server.  
+- Draft development and testing documentation.  
 
-# Sprint 6
-1. Test performance and optimize Unity settings.
-2. Conduct user testing and final documentation.
+### **Sprint 6 – Performance Testing & Final Review**
+- Conduct performance profiling and optimisation.  
+- Perform user testing and feedback collection.  
+- Finalise project documentation and deliverables.  
