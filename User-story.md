@@ -43,7 +43,7 @@ As a stakeholder, I want to flag content, request corrections or takedowns, and 
 13. Attribution & Credits (MVP)
 As a contributor, I want all field teams and community partners properly credited with visible licensing terms, so that contributions are acknowledged and rights are clear.
 
-14. Offline / Kiosk Mode (Enhancement)
+14. Offline Mode (Enhancement)
 As a community partner, I want a pre-cached offline mode for exhibitions with poor connectivity, so that visitors can still access the content on-site.
 
 **Researcher**
