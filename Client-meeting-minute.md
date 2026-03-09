@@ -13,6 +13,8 @@
   - [Week 1](#sprint-3-week-1)
   - [Week 2](#sprint-3-week-2)
   - [Week 3](#sprint-3-week-3)
+- [Sprint 4](#sprint-4)
+  - [Week 2](#sprint-4-week-2)
 
 <a id="sprint-1"></a>
 ## Sprint 1
