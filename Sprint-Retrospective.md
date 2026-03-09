@@ -4,6 +4,8 @@
 
 [Sprint3-Retrospective](https://github.com/touhou1080/FelsCave/wiki/Sprint-3-Retrospective)
 
+[Sprint4-Retrospective](https://github.com/touhou1080/FelsCave/wiki/Sprint-4-Retrospective)
+
 # Individual reflection
 [Individual reflection](https://github.com/touhou1080/FelsCave/wiki/Individual-reflection)
 
