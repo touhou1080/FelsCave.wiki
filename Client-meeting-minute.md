@@ -399,3 +399,50 @@ Prepare a **Next-Semester Optimisation Plan**:
 | **UI:** Short, clear captions; check **font size** and **contrast**; time the **subtitles** well.|  Project Team                  | Next Semester  |
 | **Visual Quality:** Lighting pass for murals; add **LODs**, **occlusion culling**, and **texture streaming**; consider **light baking**.|  Project Team          | Next Semester  |
 | **Boat Prelude:** keep optional until cave scene is polished.|  Project Team          | Next Semester  |
+
+
+<a id="sprint-4-week-2"></a>
+### Sprint 4-Week 2
+
+**Location:** HIVE (ANU)  
+**Attendance:** Stakeholders (Ash, Chris), Project Team
+
+## What Results Has Our Team Delivered
+
+### 1. Pre-Cave Boat Tour
+- **NPC Navigation:** Implemented a wooden boat rowed by an NPC that transports users to the cave entrance.
+- **Dynamic Narration:** The NPC provides a background introduction to Fels Cave during the journey. The rowing speed and dialogue are synchronized to ensure the narration concludes exactly as the user arrives at the island.
+
+### 2. Cave Interior Interaction & Logic
+- **Lighting Sequence:** The scene starts in total darkness. The NPC prompts the user to find a light source, triggering a UI guide to pick up coconut leaves.
+- **Animation & Triggers:** Successfully implemented "pickup" and "clapping" animations. Once the user performs the strike action, the cave illuminates, and a confirmation prompt appears.
+- **Mural Exploration:** The NPC guides the user to the murals. Interactive frames now appear when approaching a painting; clicking them opens a high-definition version with a detailed text description.
+
+### 3. Web Deployment & Front-end
+- **Performance Optimization:** Initial web testing is complete. While the PC version runs smoothly, we are addressing mobile performance bottlenecks by compressing the 3D model (target: reducing the current **2GB** size to a mobile-optimized range).
+- **Front-end Progress:** UI design and front-end page construction are proceeding as planned.
+
+## Feedback from the Client (Ash, Chris)
+- The stakeholders expressed high satisfaction with the progress, particularly the immersive "dark-to-light" interaction and the synchronized boat tour intro.
+
+## Agenda
+**Content Integration & Deployment Preparation:**
+- Transition from placeholder text to official historical narratives.
+- Finalize asset compression for mobile accessibility.
+- Confirm web hosting credentials for final delivery.
+
+## Discussion Points
+- **Script Refinement:** Moving from team-written prompts to stakeholder-approved historical content.
+- **Technical Constraints:** Balancing 3D model quality with mobile browser loading speeds.
+- **Server Infrastructure:** Requirements for official web deployment.
+
+## Action Items
+
+| Action | Responsible | Due Date |
+| :--- | :--- | :--- |
+| **Pre-Cave Boat Tour:** Provide official NPC commentary/historical script. | Stakeholders (Ash, Chris) | March 26 |
+| **Cave Painting:** Provide detailed textual descriptions for HD mural pop-ups. | Stakeholders (Ash, Chris) | March 26  |
+| **Tour Guide Dialogue:** Provide conversational scripts for NPC-led navigation. | Stakeholders (Ash, Chris) | March 26  |
+| **Web Domain & Server:** Provide official credentials/details for final deployment. | Stakeholders (Ash, Chris) | April 30 |
+| **Optimization:** Continue 3D model compression (2GB → [Target] MB). | Project Team | Sprint5 |
+| **Front-end:** Finalize UI development and integrate with the web build. | Project Team | Sprint5 |
