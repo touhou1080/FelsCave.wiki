@@ -7,9 +7,6 @@ Here contains all documents for FelsCave.
 
 <br>
 
-Tutor meetings:
-[Tutor-meeting-record-Sprint](https://github.com/touhou1080/FelsCave/wiki/Tutor-meeting-record)
-
 Stakeholder meetings:
 [Stakeholder-meeting-minute-Sprint](https://github.com/touhou1080/FelsCave/wiki/Client-meeting-minute)
 
@@ -51,6 +48,9 @@ Requirements and constraints:
 
 PhotoGrammetry softwares:
 [PhotoGrammetry softwares](https://github.com/touhou1080/FelsCave/wiki/PhotoGrammetry-softwares)
+
+Tutor meetings:
+[Tutor-meeting-record-Sprint](https://github.com/touhou1080/FelsCave/wiki/Tutor-meeting-record)
 
 Github Id to Real Name:
 [Github Id to Real Name](https://github.com/touhou1080/FelsCave/wiki/Github-Id-to-real-Name)
