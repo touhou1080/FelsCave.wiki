@@ -35,3 +35,8 @@ To achieve this, I learned how to effectively reduce the triangle count of the m
 Additionally, the provided photogrammetry data did not include the bottom section of the cave. I therefore created this missing portion myself and found appropriate rock textures to complete the floor of Felscave in a consistent and believable way.
 
 ### What could have gone better
+
+During optimization, I tried using shaders I wasn’t very familiar with to improve the visual effect, which ended up costing quite a bit of time. In future work, I should prioritize approaches and techniques that I’m already comfortable with.
+
+
+
