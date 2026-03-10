@@ -25,3 +25,13 @@ High Iteration Costs: Significant effort was invested in custom skeletal animati
 Adopt Cinemachine Workflow: For any future requirements involving camera movement, POV switching, or cutscenes, I will prioritize using Cinemachine and Timeline. This will allow for professional-grade transitions (Dolly Paths, Blending) and significantly reduce debugging time.
 
 Rapid Prototyping: Before committing extensive hours to complex custom assets (like rigging and skinning), I will use placeholders or primitive shapes to verify core mechanics and visual feel.
+
+## Dongkai Wang
+### What went well
+In this sprint, my primary goal was to optimize the 3D model and textures so the project could run smoothly in a mobile web browser while maintaining acceptable visual quality.
+
+To achieve this, I learned how to effectively reduce the triangle count of the model and lower texture resolution using Blender. I also learned the process of baking ambient occlusion and normal maps for the cave model. These techniques allowed us to significantly improve perceived visual quality while using a much lighter mesh and smaller textures.
+
+Additionally, the provided photogrammetry data did not include the bottom section of the cave. I therefore created this missing portion myself and found appropriate rock textures to complete the floor of Felscave in a consistent and believable way.
+
+### What could have gone better
