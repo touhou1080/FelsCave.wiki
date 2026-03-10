@@ -5,3 +5,23 @@ In this sprint, I successfully designed a web page which can load glb file and g
 I could have loaded Fels cave's 3D model instead of smaller temporary one if time permits. Now the ability of the web to hold big size models is still in question and waiting for test.
 ### What I could try differently next time
 Add more features and functions to the web
+
+## Zhongwei Zhang
+### What Went Well
+Visual Effects Implementation: Successfully implemented a smoke effect for falling coconuts using a free Unity VFX package, which significantly enhanced the environmental feedback and visual quality.
+
+Shader Graph Optimization: Refined a custom Shader Graph by disabling the base mesh rendering (removing the default gray mesh) to focus exclusively on a semi-transparent outline effect. This achieved a cleaner, more stylized visual result for the highlighted objects.
+
+Animation Technical Exploration: Proactively attempted to create custom skeletal animations for the coconut leaf swaying. Although not included in the final build, I successfully navigated the workflow from rigging to animation, gaining valuable technical experience.
+
+Asset Integration & Adaptability: When custom asset production hit a bottleneck, I quickly pivoted to using Mixamo character animations, ensuring that the Sprint tasks were delivered on schedule.
+### What Could Have Gone Better
+Underestimation of Asset Requirements: While attempting to create first-person hand animations for the coconut leaf movement, I encountered difficulties due to a lack of compatible animation assets, which temporarily stalled development progress.
+
+Suboptimal Camera Control Solution: I initially used a fixed-camera approach (similar to a cutscene) to handle the leaf-swaying sequence. However, implementing manual camera movement led to several technical issues regarding transition smoothness and positioning.
+
+High Iteration Costs: Significant effort was invested in custom skeletal animations that were ultimately replaced. I should have validated the feasibility with a rapid prototype earlier in the process.
+### What I Could Try Differently Next Time
+Adopt Cinemachine Workflow: For any future requirements involving camera movement, POV switching, or cutscenes, I will prioritize using Cinemachine and Timeline. This will allow for professional-grade transitions (Dolly Paths, Blending) and significantly reduce debugging time.
+
+Rapid Prototyping: Before committing extensive hours to complex custom assets (like rigging and skinning), I will use placeholders or primitive shapes to verify core mechanics and visual feel.
