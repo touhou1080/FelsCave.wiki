@@ -38,5 +38,6 @@ Additionally, the provided photogrammetry data did not include the bottom sectio
 
 During optimization, I tried using shaders I wasn’t very familiar with to improve the visual effect, which ended up costing quite a bit of time. In future work, I should prioritize approaches and techniques that I’m already comfortable with.
 
-
+### What I Could Try Differently Next Time
+Compared with simply optimizing the texture, Applying some lighting and post processing effect as well might be a good choice.
 
