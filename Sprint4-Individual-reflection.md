@@ -41,3 +41,13 @@ During optimization, I tried using shaders I wasn’t very familiar with to impr
 ### What I Could Try Differently Next Time
 Compared with simply optimizing the texture, Applying some lighting and post processing effect as well might be a good choice.
 
+## HongYue Yu
+### What went well
+This sprint we exchange advice with StakeHolder, show what we have done and plan to do for this semester. 
+My task is to implement the introduction of the project, it is a island scene about the FelsCave's surroundings. I coded a local man paddle a boat to take the visitor to the cave, while describing the history and background of the cave.
+This is designed by stakeholder and our team, I think this part is necessary for the visitor to get to know the acknowledge before entering the cave.
+
+### What could have gone better
+The island scene is just a template, maybe it should be adjusted based on the real surroundings of the cave.
+The paddling path, human model and animation is rough, just some resource from internet, which should be modified in the future.
+The scene still contains huge resource, such as models, water and trees. To make true it can run on website, I will optimise the performace continuously.
