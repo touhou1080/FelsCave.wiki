@@ -8,7 +8,7 @@ Add more features and functions to the web
 
 ## Zhongwei Zhang
 ### What Went Well
-Visual Effects Implementation: Successfully implemented a smoke effect for falling coconuts using a free Unity VFX package, which significantly enhanced the environmental feedback and visual quality.
+Visual Effects Implementation: Successfully implemented a smoke effect for falling coconuts leaf using a free Unity VFX package, which enhanced the environmental feedback and visual quality.
 
 Shader Graph Optimization: Refined a custom Shader Graph by disabling the base mesh rendering (removing the default gray mesh) to focus exclusively on a semi-transparent outline effect. This achieved a cleaner, more stylized visual result for the highlighted objects.
 
