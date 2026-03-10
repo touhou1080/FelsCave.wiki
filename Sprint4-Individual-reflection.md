@@ -1,2 +1,4 @@
 ## Yuxi Liu
-### What have gone well
+### What went well
+### What could have gone better
+### 
