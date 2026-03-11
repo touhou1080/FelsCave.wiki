@@ -11,9 +11,8 @@
 **What Could Have Gone Better:**
 * **Late Technical Risk Identification:** Although we successfully compressed the 2GB model this sprint, this performance bottleneck was only exposed during mobile web testing. Had we treated this as a Technical Spike earlier in the sprint, the team would have faced much less pressure during the latter half.
 * **Blockers from External Dependencies:** The detailed texts for the cave paintings and the tour guide dialogue scripts are still pending. This forced us to use placeholders for the front-end UI and NPC interactions, increasing the risk of rework later.
-* **Version Control & Collaboration Conflicts:** Due to the unique nature of the Unity engine (binary/YAML underlying structures of Scenes and Prefabs), the team encountered severe merge conflicts during collaborative code submissions. This objectively hindered the smooth execution of our standard code review process.
+* **Version Control & Collaboration Conflicts:** Due to the unique nature of the Unity engine (binary underlying structures of Scenes and Prefabs), the team encountered severe merge conflicts during collaborative code submissions. To solve this problem, we separated the inner and outer parts of the cave. But this objectively hindered the smooth execution of our standard code review process.
 
 **Action Items for Next Sprint:**
-* **Action 1:** Research and establish specific collaboration standards for Unity (e.g., exploring Unity Smart Merge, or strictly requiring team members to split features into independent Prefabs to prevent multiple people from editing the same Scene simultaneously).
-* **Action 2:** Once the merge pain points are resolved, strictly re-enforce the Pull Request (PR) and Code Review protocols.
-* **Action 3:** Continuously track the pending textual and server assets requested from the stakeholders to ensure they are received early next sprint, eliminating external blockers.
+* **Action 1:** Research and establish specific collaboration standards for Unity 
+* **Action 2:** Continuously track the pending textual and server assets requested from the stakeholders to ensure they are received early next sprint, eliminating external blockers.
