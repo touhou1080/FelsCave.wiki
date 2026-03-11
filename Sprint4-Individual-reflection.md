@@ -51,3 +51,19 @@ This is designed by stakeholder and our team, I think this part is necessary for
 The island scene is just a template, maybe it should be adjusted based on the real surroundings of the cave.
 The paddling path, human model and animation is rough, just some resource from internet, which should be modified in the future.
 The scene still contains huge resource, such as models, water and trees. To make true it can run on website, I will optimise the performace continuously.
+
+## Jianing Liu
+### What went well
+This sprint I focused on implementing the interaction system between the player and NPC in the cave scene. I fixed several issues in the dialogue system so that conversations can be triggered correctly when the player interacts with an NPC. After the bug was fixed, the dialogue editor works properly again and the NPC can guide the player through the conversation flow.
+
+In addition, I implemented an NPC guiding behavior that allows the NPC to lead the player to a specific location after a dialogue option is selected. This interaction is important for the visitor experience, because it helps guide users through the cave environment instead of letting them explore without direction. By combining the dialogue system with navigation behavior, the NPC can now provide instructions and physically move to demonstrate where the player should go next.
+
+This feature improves the storytelling and guidance in the environment, which aligns with the stakeholder’s idea of creating a guided exploration experience for visitors.
+
+### What could have gone better
+The current interaction and NPC movement are still quite basic and could be improved to make the behaviour more natural. In addition, the system still needs further integration with other components such as behaviour graphs and more advanced interaction prompts.
+
+In the future, I will continue refining the dialogue interaction and NPC navigation to create a smoother user experience.
+
+### What I could try differently next time
+Next time I would like to design the NPC behaviour and interaction flow earlier in the sprint. This could help reduce debugging time and make the system easier to extend when new features are added.
