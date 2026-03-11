@@ -6,7 +6,7 @@
     1. Delivered the smooth "dark-to-light" transition logic based on the coconut leaf interaction.
     2. Implemented the base roaming logic for the pre-cave boat tour (predefined path and synchronized arrival timing).
     3. Successfully implemented the NPC navigation logic within the cave.
-    4. **Major Technical Breakthrough:** Through techniques like optimizing triangle counts and applying normal maps, we successfully compressed the 3D cave model from an extreme ~2GB down to ~200MB, completely resolving the WebGL loading bottleneck.
+    4. **Major Technical Breakthrough:** Through techniques like optimizing triangle counts and applying normal maps, we successfully compressed the 3D cave model from an extreme ~2GB down to ~200MB, resolving the WebGL loading bottleneck.
 
 **What Could Have Gone Better:**
 * **Late Technical Risk Identification:** Although we successfully compressed the 2GB model this sprint, this performance bottleneck was only exposed during mobile web testing. Had we treated this as a Technical Spike earlier in the sprint, the team would have faced much less pressure during the latter half.
