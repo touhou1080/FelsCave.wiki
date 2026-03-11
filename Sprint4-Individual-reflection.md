@@ -67,3 +67,17 @@ In the future, I will continue refining the dialogue interaction and NPC navigat
 
 ### What I could try differently next time
 Next time I would like to design the NPC behaviour and interaction flow earlier in the sprint. This could help reduce debugging time and make the system easier to extend when new features are added.
+
+
+## Xinyu Yang
+### What went well:
+During this sprint, I primarily acted as the bridge for project management and internal/external communication, successfully driving the standardization of the team's agile development processes.
+* **Upgrading Agile Requirements Management:** I led the restructuring of our task tracking system on GitHub. Not only did I transform vague development tasks into value-driven User Stories, but I also refined the Acceptance Criteria into highly granular, checkable lists. This improvement allowed developers to clearly understand the "Definition of Done" and significantly enhanced the team's engineering discipline.
+* **Efficient Communication and Resource Allocation:** I organized various meetings and meticulously recorded the meeting minutes. Based on stakeholder feedback and current development progress, I facilitated in-depth discussions with the team to reasonably allocate hardcore tasks like "extreme model compression (2GB -> 200MB)" and "NPC navigation". Additionally, I compiled a list of missing external assets and proactively reached out to stakeholders to request them, effectively executing upfront risk management.
+
+### What could have gone better:
+* **Blind Spots in Task Estimation:** When organizing task allocation, there was a lack of sufficient forward-looking buffer time for tasks involving underlying optimizations and unknown technical difficulties (such as the model compression solution). This put considerable sprint pressure on the developers.
+* **Objective Resistance in Enforcing Code Standards:** As the facilitator of project workflows, I found it extremely difficult to enforce standard Pull Request (PR) and Code Review practices. The root cause lies in the merge mechanism of Unity projects (the highly conflict-prone nature of Scenes and Prefabs). Because we did not establish a Unity-specific merge strategy early on, frequent code conflicts discouraged the team from submitting PRs, leading some members to compromise by committing directly or force-overwriting. This exposed my lack of experience in anticipating technical collaboration bottlenecks.
+
+### What I could try differently next time:
+* **Enhancing agile tracking with external dependencies:** The next time a situation arises where stakeholders need to provide materials, I will align the deadline with them more promptly using a clear table or board, and set up an automatic reminder mechanism to avoid becoming a Sprint blocker due to external waiting.
