@@ -88,3 +88,25 @@ During this sprint, I primarily acted as the bridge for project management and i
 ### What I could try differently next time:
 
 **Enhancing agile tracking with external dependencies:** The next time a situation arises where stakeholders need to provide materials, I will align the deadline with them more promptly using a clear table or board, and set up an automatic reminder mechanism to avoid becoming a Sprint blocker due to external waiting.
+
+## Lau Yam Chun
+
+### What went well
+
+This sprint I focused on researching the technical feasibility of deploying the game to the mobile web. Currently, the Unity WebGL build of the project is around 500 MB, which works on desktop browsers but cannot be loaded properly on most mobile browsers. I investigated the limitations of mobile browsers when loading large WebGL builds and explored possible approaches to reduce the loading pressure on mobile devices. This research helped the team better understand the technical constraints of deploying a Unity game to mobile web platforms.
+
+In addition, I started experimenting with transferring parts of the website UI to React. The goal is to separate the web interface from the Unity build so that the surrounding website (such as menus, information panels, and other interface elements) can be handled by React instead of being fully embedded in Unity. This approach may improve the flexibility of the web interface and allow us to optimise how the game and website interact.
+
+Overall, these tasks helped clarify some of the technical challenges of delivering the project on the web and explored possible directions for improving the web experience.
+
+### What could have gone better
+
+One challenge during this sprint was that the size of the Unity WebGL build is still very large, which limits its usability on mobile browsers. Although I was able to identify some of the technical issues, further investigation and optimisation strategies are still needed, such as asset compression, build size reduction, or alternative deployment methods.
+
+Additionally, the integration between the Unity game and the React-based web interface is still at an early stage. More work is required to properly connect the two systems and ensure that communication between the web UI and the game functions smoothly.
+
+### What I could try differently next time
+
+Next time, I would like to explore optimisation strategies for reducing the Unity WebGL build size earlier in the development process. This could include researching build compression methods, asset management strategies, or alternative deployment solutions that better support mobile browsers.
+
+I would also like to continue developing the React-based website interface and experiment with ways to integrate it more effectively with the Unity application. Establishing a clearer architecture between the web frontend and the game may help improve both performance and maintainability.
