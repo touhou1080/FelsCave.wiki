@@ -13,6 +13,9 @@ Stakeholder meetings:
 Group meetings:
 [Group meetings](https://github.com/touhou1080/FelsCave/wiki/Group-meeting-home)
 
+Sprint Retrospective:
+[Sprint Retrospective](https://github.com/touhou1080/FelsCave/wiki/Sprint-Retrospective)
+
 Unity Game Repository Link
 [Fels Cave Game](https://github.com/ScarletSwordX/FelsCaveUnity)
 
@@ -36,9 +39,6 @@ Milestone:
 
 Product-Backlog-Item(PBI):
 [Product-Backlog-Item(PBI)](https://github.com/users/touhou1080/projects/3/views/6)
-
-Sprint Retrospective:
-[Sprint Retrospective](https://github.com/touhou1080/FelsCave/wiki/Sprint-Retrospective)
 
 Risks and methods:
 [Risks and methods](https://github.com/touhou1080/FelsCave/wiki/Risks-and-methods)
