@@ -15,6 +15,7 @@
   - [Week 3](#sprint-3-week-3)
 - [Sprint 4](#sprint-4)
   - [Week 2](#sprint-4-week-2)
+  - [Week 3](#sprint-4-week-3)
 
 <a id="sprint-1"></a>
 ## Sprint 1
@@ -446,3 +447,98 @@ Prepare a **Next-Semester Optimisation Plan**:
 | **Web Domain & Server:** Provide official credentials/details for final deployment. | Stakeholders (Ash, Chris) | April 30 |
 | **Optimization:** Continue 3D model compression (2GB → [Target] MB). | Project Team | Sprint5 |
 | **Front-end:** Finalize UI development and integrate with the web build. | Project Team | Sprint5 |
+
+
+
+<a id="sprint-4-week-3"></a>
+### Sprint 4-Week 3
+
+**Location:** HIVE (ANU)  
+**Attendance:** Stakeholders (Ash), Project Team
+
+## What Results Has Our Team Delivered
+
+### 1. Pre-Cave Boat Tour Optimization
+- **Natural Navigation:** Refined the boat’s movement speed and trajectory to ensure a more fluid and natural arrival at the cave entrance.
+- **Atmospheric Adjustment:** Improved the transition between the open sea and the cave approach to enhance immersion.
+
+### 2. Cave Interior & Interaction
+- **Cultural Interaction Logic:** Successfully implemented the "Coconut Leaf Lighting" sequence. This interaction is grounded in local customs and mythology, where users use coconut leaves to illuminate the dark cave.
+- **Visual Refinement:** Added occluders and additional environmental details to the 3D cave model, significantly improving the visual depth and realism of the interior space.
+
+### 3. NPC Guidance System
+- **Instructional Logic:** Fully implemented the NPC guide’s logic to direct users through the experience. The NPC now actively prompts users on where to go and how to interact with the environment (e.g., triggering the lighting sequence).
+
+## Feedback from the Client (Ash)
+- **High Satisfaction:** Ash expressed great satisfaction with the current progress, particularly the implementation of the lighting mechanics and the optimized boat tour.
+- **Validation:** The stakeholder reviewed the latest updates and the technical progress documented on the [GitHub Issues](https://github.com/touhou1080/FelsCave/issues) and approved of the current direction.
+
+## Agenda
+**Content Integration & Sprint 5 Planning:**
+- Detailed presentation of the Sprint 5 roadmap to the stakeholder.
+- Discussion on moving from prototype interactions to finalized narrative content.
+- Addressing technical requirements for the upcoming development cycle.
+
+## Discussion Points
+- **Sprint 5 Goals:** Alignment on the key deliverables for the next phase, including further asset refinement and interaction polishing.
+- **Narrative Integration:** Ensuring the local myths and customs (like the coconut leaf lighting) are accurately represented in the final script.
+- **Performance Benchmarks:** Maintaining visual quality while ensuring the model remains optimized for web deployment.
+
+## Action Items
+
+| Action | Responsible | Due Date |
+| :--- | :--- | :--- |
+| **Sprint 5 Roadmap:** Finalize the task breakdown and assign roles for the next sprint. | Project Team | March 9 |
+| **Model Optimization:** Continue refining cave model to ensure stable frame rates in web builds. | Project Team | Sprint 5 |
+| **PBI Update:** Update the GitHub Project board to reflect Sprint 5 priorities discussed in the meeting. | Project Team | March 9 |
+
+
+<a id="sprint-5-week-1"></a>
+### Sprint 5-Week 1
+
+**Location:** HIVE (ANU)  
+**Attendance:** Stakeholder (Ash), Project Team
+
+## What Results Has Our Team Delivered
+
+### 1. Cave Interior Interaction & Visuals
+- **Lighting Animation Optimization:** Refined the "coconut leaf lighting" sequence. The animation is now significantly smoother, and a hand model with corresponding animations has been integrated to enhance the first-person immersion.
+- **Mural Restoration:** Identified and fixed low-resolution segments of the cave murals, ensuring consistent visual quality across all interactive paintings.
+
+### 2. NPC Guide & Interaction Logic
+- **Character Overhaul:** Replaced the temporary dog model with a new human NPC guide model to better align with the project's narrative and historical context.
+- **Guidance Logic Refinement:** Further optimized the NPC's instructional triggers and movement logic within the cave.
+- **Boat Tour Streamlining:** Removed the NPC guide from the boat tour segment and optimized the transition to focus on the environment and atmosphere during the approach.
+
+### 3. Progress Review & Planning
+- **Stakeholder Showcase:** Demonstrated the latest build to Ash, including the new hand animations and the human NPC guide. 
+- **Sprint 5 Roadmap:** Presented the objectives and planned tasks for the upcoming Sprint 5.
+
+## Feedback from the Client (Ash)
+- **High Satisfaction:** Ash expressed great satisfaction with the current development progress, the visual improvements to the lighting mechanics, and the strategic direction for the next sprint.
+- **Validation:** The implementation results and the roadmap (as documented in [GitHub Issues #1080](https://github.com/touhou1080/FelsCave/issues)) were formally reviewed and approved.
+
+## Agenda
+**Sprint 5 Transition & Content Polishing:**
+- Finalize the transition of all placeholders to high-fidelity assets.
+- Review and refine the script for the new human NPC guide.
+- Prepare for the final integration of historical narratives provided by stakeholders.
+
+## Discussion Points
+- **Character Consistency:** Ensuring the new human NPC guide's animations and dialogue match the intended tone of the Fels Cave experience.
+- **Technical Performance:** Monitoring the impact of the added hand model and high-res mural fixes on web-based loading times.
+- **Sprint 5 Priorities:** Aligning team capacity with the remaining high-priority PBIs.
+
+## Action Items
+
+| Action | Responsible | Due Date |
+| :--- | :--- | :--- |
+| **NPC Script Update:** Revise dialogue prompts to better suit the human guide model. | Project Team | Sprint 5 |
+| **Performance Check:** Verify that mural fixes haven't significantly increased the total build size. | Project Team | Sprint 5 |
+| **Content Approval:** Finalize the narrative content with Ash for the upcoming integration. | Stakeholder (Ash) | Sprint 5 |
+
+
+<a id="sprint-5-week-2"></a>
+### Sprint 5-Week 2
+
+
