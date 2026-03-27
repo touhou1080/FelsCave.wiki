@@ -579,10 +579,10 @@ Prepare a **Next-Semester Optimisation Plan**:
 
 | Action | Responsible | Due Date |
 | :--- | :--- | :--- |
-| **Content Script:** Provide detailed text for boat tour, dialogue, and murals. | Stakeholders (Ash, Chris) | April 10 |
-| **Cultural Confirmation:** Confirm NPC model (Dog vs. Human) with local residents. | Stakeholders (Ash, Chris) | April 10 |
-| **Local Music:** Provide authentic audio tracks for integration. | Stakeholders (Ash, Chris) | April 15 |
-| **Documentation:** Provide templates/previous formats for the project document. | Stakeholders (Ash, Chris) | April 10 |
+| **Content Script:** Provide detailed text for boat tour, dialogue, and murals. | Stakeholders (Ash, Chris) | April 30 |
+| **Cultural Confirmation:** Confirm NPC model (Dog vs. Human) with local residents. | Stakeholders (Ash, Chris) | April 30 |
+| **Local Music:** Provide authentic audio tracks for integration. | Stakeholders (Ash, Chris) | April 30 |
+| **Documentation:** Provide templates formats for the project document. | Stakeholders (Ash, Chris) | April 30 |
 | **AI Voiceover:** Generate AI-based voice for the boat guide narration. | Project Team | Sprint 5 |
 | **Cross-Platform Testing:** Test performance on iOS/Android; evaluate Web vs. App. | Project Team | Sprint 5 |
 | **UX Improvement:** Implement subtitle speed control and bridge instruction gaps. | Project Team | Sprint 5 |
