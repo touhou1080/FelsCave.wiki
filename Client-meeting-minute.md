@@ -498,7 +498,6 @@ Prepare a **Next-Semester Optimisation Plan**:
 
 <a id="sprint-5-week-1"></a>
 ### Sprint 5-Week 1
-
 **Location:** HIVE (ANU)  
 **Attendance:** Stakeholder (Ash), Project Team
 
@@ -544,4 +543,48 @@ Prepare a **Next-Semester Optimisation Plan**:
 <a id="sprint-5-week-2"></a>
 ### Sprint 5-Week 2
 
+**Location:** HIVE (ANU)  
+**Attendance:** Stakeholders (Ash, Chris), Project Team
+
+## What Results Has Our Team Delivered
+
+### 1. Cave Interior & Interaction Optimization
+- **Enhanced UI Guidance:** Optimized instruction prompts and hint logic to ensure users clearly understand how to perform specific actions and interactions within the cave.
+- **Movement Mechanics:** Successfully implemented character walking effects to increase the realism and immersion of the first-person experience.
+- **Guidance Logic Refinement:** Further smoothed the NPC's instructional flow to minimize user confusion during transitions.
+
+### 2. Environment & Visuals
+- **Exterior Scenery Update:** Modified the landscape outside the cave based on actual historical and geographical content to ensure environmental accuracy.
+- **Model Progress:** Stakeholders reviewed the partially completed exterior models and confirmed the current visual direction is correct.
+
+### 3. Systematic Improvements
+- **Bug Fixes:** Identified and resolved an issue related to the NPC model's exit logic (NPC Exit Bug).
+
+## Feedback from the Client (Ash, Chris)
+- The stakeholders are pleased with the visual progress and the optimization of the guidance system.
+- Emphasis was placed on ensuring the project remains accessible via web browsers on mobile (iOS/Android), with a contingency plan to move to a native App if web performance is insufficient.
+
+## Agenda
+**Content Finalization & Technical Validation:**
+- Finalize the script for all text boxes (Boat tour, Dialogue, Murals).
+- Conduct comprehensive cross-platform testing (Web vs. App) on mobile devices.
+- Integrate cultural assets (Music, NPC identity confirmation).
+
+## Discussion Points
+- **Cultural Authenticity:** The choice between a dog or human NPC model will be deferred to local community members for final confirmation.
+- **Web Feasibility:** Discussion on whether the current 3D compression allows for a smooth mobile web experience or if an App-based delivery is required.
+- **User Experience Gaps:** Identifying moments where users may feel "lost" between NPC instructions and adding supplementary cues.
+
+## Action Items
+
+| Action | Responsible | Due Date |
+| :--- | :--- | :--- |
+| **Content Script:** Provide detailed text for boat tour, dialogue, and murals. | Stakeholders (Ash, Chris) | April 10 |
+| **Cultural Confirmation:** Confirm NPC model (Dog vs. Human) with local residents. | Stakeholders (Ash, Chris) | April 10 |
+| **Local Music:** Provide authentic audio tracks for integration. | Stakeholders (Ash, Chris) | April 15 |
+| **Documentation:** Provide templates/previous formats for the project document. | Stakeholders (Ash, Chris) | April 10 |
+| **AI Voiceover:** Generate AI-based voice for the boat guide narration. | Project Team | Sprint 5 |
+| **Cross-Platform Testing:** Test performance on iOS/Android; evaluate Web vs. App. | Project Team | Sprint 5 |
+| **UX Improvement:** Implement subtitle speed control and bridge instruction gaps. | Project Team | Sprint 5 |
+| **Project Documentation:** Draft the comprehensive project document based on templates. | Project Team | April 30 |
 
