@@ -31,3 +31,26 @@ Now it is satisfied with the real geography state, and the location of the cave 
 The scene contains some performance issue, especially on mobile device.
 I found the unity webgl is not completely support to mobile website, so I have discussed with teammates and stakeholder.
 The acceptable solution is record a video of the introduction part, playing it before visitor enter the cave.
+
+
+## Zhongwei Zhang
+### What went well
+
+This sprint, I focused on improving environmental visuals and NPC movement systems in Unity. I used Blender’s cloth simulation to fix the floating issue of the coconut leaves, which made them behave more naturally and improved the overall scene realism.
+
+Since there were no suitable animation assets available , I created custom animations myself. This allowed me to better control how the coconut leaves interact with the cave lighting and ensured the visual effect matched the intended atmosphere. 
+
+Another major improvement was in NPC movement. By combining root motion with NavMeshAgent, I was able to eliminate foot sliding and achieve more grounded and realistic movement. This helped align animation and navigation more effectively and improved the overall quality of NPC behaviour.
+
+### What could have gone better
+
+Some issues arose due to the terrain complexity inside the cave. Because of uneven height differences, the NPC occasionally exhibited jittering or unstable movement. This indicates that the current setup between NavMeshAgent and root motion still needs further tuning, especially in non-flat environments.
+
+Additionally, creating custom animations from scratch took more time than expected. While it provided flexibility, it also slowed down overall progress, particularly when iterating on both animation and logic at the same time.
+
+### What I could try differently next time
+
+Next time, I would spend more time evaluating terrain and navigation constraints earlier in the process. For example, I could simplify collision geometry or adjust NavMesh settings to better handle uneven surfaces before integrating animations.
+
+I would also consider preparing or sourcing animation references in advance to reduce the workload of creating animations entirely from scratch. If custom animations are still required, I would plan them more systematically to avoid repeated iteration.
+
