@@ -13,3 +13,11 @@ Another thing that could have gone better is that I changed some parts step by s
 Next time, I would first map out which script is responsible for each part of the feature before starting to modify the code. For example, I would check in advance which script controls dialogue progression, which one controls movement, and which one is only used for testing or editor functions. This would make debugging more efficient.
 
 I would also test each function in smaller stages. For example, I would first confirm that the dialogue input logic works correctly, then check that the NPC movement trigger is called properly, and finally connect everything together. This would reduce confusion and make the debugging process more organised.
+
+## Yuxi Liu
+### What went well
+During this sprint, I successfully extracted the Unity scene created and modified by my teammates and converted it into a WebGL build. I also updated the website I developed by adding new features to support loading the WebGL program. In addition, I conducted performance testing on both PC and mobile devices.
+### What could have gone better
+The performance of the WebGL program on mobile devices was not satisfactory. If I had completed the testing earlier, my teammates would have had more time to refine and improve their respective components.
+### What I could try differently next time
+Next time, I could start testing earlier and explore optimizing the website and adjusting WebGL build settings. This may help improve performance, especially on mobile devices.
