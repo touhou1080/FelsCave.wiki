@@ -6,4 +6,4 @@
 
 [Sprint 4 Individual reflection](https://github.com/touhou1080/FelsCave/wiki/Sprint4-Individual-reflection)
 
-[Sprint 5 Individual reflection](https://github.com/touhou1080/FelsCave/wiki/Sprint4-Individual-reflection)
+[Sprint 5 Individual reflection](https://github.com/touhou1080/FelsCave/wiki/Sprint5-Individual-reflection)
