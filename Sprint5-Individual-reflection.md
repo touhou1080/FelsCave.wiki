@@ -21,3 +21,13 @@ During this sprint, I successfully extracted the Unity scene created and modifie
 The performance of the WebGL program on mobile devices was not satisfactory. If I had completed the testing earlier, my teammates would have had more time to refine and improve their respective components.
 ### What I could try differently next time
 Next time, I could start testing earlier and explore optimizing the website and adjusting WebGL build settings. This may help improve performance, especially on mobile devices.
+
+## Hongyue Yu
+### What went well
+I fetch some resource of surrounding environment of the cave from stakeholder, and modify the original island scene.
+Now it is satisfied with the real geography state, and the location of the cave is similar to the records before the earthquake.
+
+### What could have gone better
+The scene contains some performance issue, especially on mobile device.
+I found the unity webgl is not completely support to mobile website, so I have discussed with teammates and stakeholder.
+The acceptable solution is record a video of the introduction part, playing it before visitor enter the cave.
