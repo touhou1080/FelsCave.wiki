@@ -538,6 +538,8 @@ Prepare a **Next-Semester Optimisation Plan**:
 | **NPC Script Update:** Revise dialogue prompts to better suit the human guide model. | Project Team | Sprint 5 |
 | **Performance Check:** Verify that mural fixes haven't significantly increased the total build size. | Project Team | Sprint 5 |
 | **Content Approval:** Finalize the narrative content with Ash for the upcoming integration. | Stakeholder (Ash) | Sprint 5 |
+| **Content upload:** Stakeholder hopes to be able to convert the current project's display effect into a video and upload it to YouTube. | Project Team  | Sprint 5 |
+
 
 
 <a id="sprint-5-week-2"></a>
