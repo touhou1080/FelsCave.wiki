@@ -80,3 +80,6 @@ In this development project, I should introduce performance monitoring and debug
 
 ### What I could try differently next time
 
+While using a black skybox to hide the seams works, there appear to be better approaches that could genuinely eliminate the seams altogether—though they would involve significantly more work. If I face similar needs in future projects, I will improve my time management and make an effort to explore these methods.
+
+
