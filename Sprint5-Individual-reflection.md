@@ -55,17 +55,17 @@ Next time, I would spend more time evaluating terrain and navigation constraints
 I would also consider preparing or sourcing animation references in advance to reduce the workload of creating animations entirely from scratch. If custom animations are still required, I would plan them more systematically to avoid repeated iteration.
 
 
-### Xinyu Yang
+## Xinyu Yang
 
-**What went well**
+### What went well
 
 This sprint, I focused on strategic leadership and project vision by identifying critical gaps in the user experience and translating them into actionable tasks for the development team. I recognized that the original 3D scanning process left the cave entrance structurally incomplete and caused visible slicing gaps after model compression; by communicating these visual requirements to my team, we successfully restored the environmental realism. I also spearheaded the overhaul of the NPC system, moving from a placeholder dog model to a culturally appropriate human guide, and directed the team to implement natural walking animations and immersive hand-model interactions for the lighting ritual. Furthermore, I led the 3.27 meeting with stakeholders Ash and Chris, securing their high satisfaction with our current progress and the refined boat tour mechanics. Beyond immediate development, I successfully completed the comprehensive planning and task alignment for Sprint 6, ensuring a clear roadmap for the final handover and deployment phase.
 
-**What could have gone better**
+### What could have gone better
 
 One challenge I encountered was that the "guidance gaps" in the NPC instruction flow—moments where the user is left without direction—were only fully identified during integrated testing. This suggests that conducting earlier low-fidelity logic walkthroughs or "blind" testing sessions could have caught these narrative hitches sooner. Additionally, the project is currently facing a bottleneck regarding external dependencies, as we are still waiting for the finalized historical scripts and local music from the stakeholders, which adds pressure to our final integration timeline. The technical uncertainty between a WebGL deployment and a native App also remains a point of ambiguity; while we have established a contingency plan, the final decision is dependent on further performance benchmarks on mobile devices, which has slightly delayed finalizing the front-end infrastructure.
 
-**What I could try differently next time**
+### What I could try differently next time
 
 In future sprints, I would implement more rigorous UX stress-testing earlier in the development cycle to identify interaction logic gaps before the NPC animations and scripts are fully finalized. To manage external dependencies more effectively, I would establish firmer "hard deadlines" for stakeholder-provided assets like music and narrative content, allowing the team more buffer time for integration and testing. I also plan to refine my delegation framework by providing even more detailed User Stories and visual mockups during the initial conceptual phase; this would further streamline the bridge between my project vision and the team's technical implementation, reducing the need for iterative corrections during the build process.
 
