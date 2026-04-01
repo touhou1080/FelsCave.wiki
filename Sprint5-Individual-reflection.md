@@ -69,3 +69,14 @@ One challenge I encountered was that the "guidance gaps" in the NPC instruction 
 
 In future sprints, I would implement more rigorous UX stress-testing earlier in the development cycle to identify interaction logic gaps before the NPC animations and scripts are fully finalized. To manage external dependencies more effectively, I would establish firmer "hard deadlines" for stakeholder-provided assets like music and narrative content, allowing the team more buffer time for integration and testing. I also plan to refine my delegation framework by providing even more detailed User Stories and visual mockups during the initial conceptual phase; this would further streamline the bridge between my project vision and the team's technical implementation, reducing the need for iterative corrections during the build process.
 
+## Dongkai Wang
+
+### What went well
+The model related work is well finished. The comprehensive visual effect satisfied our clients and all the important mural details are clearly visible. By implementing a black skybox, the seams between the cave model components are invisible to the user, which is a great leap for overall visual presentation. 
+
+### What could have gone better
+
+In this development project, I should introduce performance monitoring and debugging tools as early as possible. This way, I and other team members can dynamically monitor the current performance consumption, identify the points that urgently need optimization, and also view error messages on the mobile end.
+
+### What I could try differently next time
+
