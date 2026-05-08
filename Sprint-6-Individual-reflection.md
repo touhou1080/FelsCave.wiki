@@ -26,8 +26,8 @@ The HUD still needs more testing on different devices. Some UI elements may need
 Next time, I could design the HUD layout earlier before implementing it. I should also test the UI more often on both desktop and mobile. This would help make the controls clearer and improve the overall player experience.
 
 
-##Zhongwei Zhang
-###What went well
+## Zhongwei Zhang
+### What went well
 
 This sprint, I focused on refactoring the project’s input handling system and improving UI adaptability across different devices. I reorganized the existing input logic and migrated it into Unity’s Input System, allowing keyboard, mouse, controller, and other device inputs to be managed through a unified interface.
 
@@ -37,7 +37,7 @@ Another major improvement was the UI prompt system. I modified the prompt displa
 
 I also adjusted the UI layout to better support different screen aspect ratios and resolutions. By improving the layout structure and using more flexible UI adaptation settings, the interface can now remain more consistent across multiple devices and screen sizes.
 
-###What could have gone better
+### What could have gone better
 
 One challenge I encountered was that the original input logic was scattered across different scripts, which made the refactoring process more time-consuming than expected. Some input behaviours were directly tied to specific devices, so they had to be carefully separated and rewritten to fit the new unified Input System structure.
 
@@ -45,7 +45,7 @@ Additionally, UI adaptation required more testing than expected. Different aspec
 
 The device-specific prompt system also required extra attention, because the displayed text had to stay synchronized with the actual input bindings. If the input binding changed but the prompt text was not updated correctly, it could confuse the player.
 
-###What I could try differently next time
+### What I could try differently next time
 
 Next time, I would define a clearer input abstraction layer earlier in development, instead of allowing different systems to access device-specific inputs directly. This would make future platform expansion and input rebinding much easier.
 
