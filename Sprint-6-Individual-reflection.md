@@ -69,5 +69,5 @@ I modify the island scene by adjusting the assigment of environment, the path po
 ## what went well
 In this sprint, we collaborated to finish the project. I have tried to build the project on WebGL platform so that it could operate on a mobile phone browser. I looked up some technological documents and finally succeed, which is inspiring. And I have finished the Development Environment, Project Package and Unity Project Structure and 3D Reconstruction and Asset Pipeline parts in the handover document.
 
-##what could have gone better
+## what could have gone better
 I should have made multiply builds to meet the different hardware level of different devices.
