@@ -14,3 +14,5 @@
 [Group meeting-Sprint 4_2](https://github.com/touhou1080/FelsCave/wiki/Group-meeting%E2%80%90Sprint-4_2)
 
 [Group meeting-Sprint 5_1](https://github.com/touhou1080/FelsCave/wiki/Group-meeting%E2%80%90Sprint-5_1)
+
+[Group meeting-Sprint 6_1](https://github.com/touhou1080/FelsCave/wiki/Group-meeting%E2%80%90Sprint-6_1)
