@@ -73,7 +73,6 @@ If time and budget permits, I may try to learn how to apply for a cloud server a
 I modify the island scene by adjusting the assigment of environment, the path points and the dialog. I generate a human voice in the content of new version background information about FelsCave by AI. Now the introduction is a boat journey with a aside describing.
 
 ### Dongkai Wang
-
 ## what went well
 In this sprint, we collaborated to finish the project. I have tried to build the project on WebGL platform so that it could operate on a mobile phone browser. I looked up some technological documents and finally succeed, which is inspiring. And I have finished the Development Environment, Project Package and Unity Project Structure and 3D Reconstruction and Asset Pipeline parts in the handover document.
 
