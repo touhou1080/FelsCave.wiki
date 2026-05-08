@@ -627,8 +627,8 @@ Prepare a **Next-Semester Optimisation Plan**:
 | Action | Responsible | Due Date |
 | :--- | :--- | :--- |
 | **Content Scripts:** Provide finalized text for boat tour, murals, and NPC dialogue. | Stakeholders (Ash, Chris) | April 30 |
-| **Mobile UI Mapping:** Develop the initial layout for touch-screen navigation prompts. | Project Team | Week 2 |
-| **Optimization Check:** Perform initial stress tests on mobile browsers for the new video assets. | Project Team | Week 2 |
+| **Mobile UI Mapping:** Develop the initial layout for touch-screen navigation prompts. | Project Team | April 30 |
+| **Optimization Check:** Perform initial stress tests on mobile browsers for the new video assets. | Project Team | April 30 |
 
 ---
 
@@ -669,6 +669,6 @@ Prepare a **Next-Semester Optimisation Plan**:
 
 | Action | Responsible | Due Date |
 | :--- | :--- | :--- |
-| **Final Bug Scrub:** Identify and resolve any minor UI clipping or interaction logic errors. | Project Team | Week 3 |
-| **Deployment Manual:** Draft a step-by-step guide for stakeholders regarding project hosting. | Project Team | April 30 |
-| **Technical Truth Document:** Finalize the comprehensive project documentation for handover. | Project Team | April 30 |
+| **Final Bug Scrub:** Identify and resolve any minor UI clipping or interaction logic errors. | Project Team | MAY 5 |
+| **Deployment Manual:** Draft a step-by-step guide for stakeholders regarding project hosting. | Project Team | MAY 5 |
+| **Technical Truth Document:** Finalize the comprehensive project documentation for handover. | Project Team | MAY 5 |
