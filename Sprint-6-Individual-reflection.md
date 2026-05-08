@@ -24,3 +24,31 @@ The HUD still needs more testing on different devices. Some UI elements may need
 ### What I could try differently next time
 
 Next time, I could design the HUD layout earlier before implementing it. I should also test the UI more often on both desktop and mobile. This would help make the controls clearer and improve the overall player experience.
+
+
+##Zhongwei Zhang
+###What went well
+
+This sprint, I focused on refactoring the project’s input handling system and improving UI adaptability across different devices. I reorganized the existing input logic and migrated it into Unity’s Input System, allowing keyboard, mouse, controller, and other device inputs to be managed through a unified interface.
+
+By standardizing the input access layer in code, I reduced the dependency on device-specific input checks and made the control logic easier to maintain and extend. This also improved the consistency of player interactions across different platforms.
+
+Another major improvement was the UI prompt system. I modified the prompt display logic so that the game can show different instruction text depending on the current input device. For example, keyboard users and controller users can now receive corresponding button prompts, which makes the interaction guidance clearer and more platform-friendly.
+
+I also adjusted the UI layout to better support different screen aspect ratios and resolutions. By improving the layout structure and using more flexible UI adaptation settings, the interface can now remain more consistent across multiple devices and screen sizes.
+
+###What could have gone better
+
+One challenge I encountered was that the original input logic was scattered across different scripts, which made the refactoring process more time-consuming than expected. Some input behaviours were directly tied to specific devices, so they had to be carefully separated and rewritten to fit the new unified Input System structure.
+
+Additionally, UI adaptation required more testing than expected. Different aspect ratios and resolutions exposed layout issues that were not obvious in the original development resolution. Some UI elements needed repeated adjustment to avoid overlapping, stretching, or being displayed in unsuitable positions.
+
+The device-specific prompt system also required extra attention, because the displayed text had to stay synchronized with the actual input bindings. If the input binding changed but the prompt text was not updated correctly, it could confuse the player.
+
+###What I could try differently next time
+
+Next time, I would define a clearer input abstraction layer earlier in development, instead of allowing different systems to access device-specific inputs directly. This would make future platform expansion and input rebinding much easier.
+
+I would also create reusable UI layout rules and test them on multiple common resolutions earlier in the sprint. This could help identify screen adaptation problems before the UI becomes too complex.
+
+For the prompt system, I would consider building a more data-driven solution, where input prompts are automatically generated from the current control scheme and binding data. This would reduce manual maintenance and make the system more reliable when supporting multiple devices.
