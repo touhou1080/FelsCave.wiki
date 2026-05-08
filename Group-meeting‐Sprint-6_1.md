@@ -1,5 +1,3 @@
-# Sprint 6 – Week 1: Multimedia Refinement & Mobile Porting
-
 **Date:** Apr-24, 2026  
 **Location:** HIVE (ANU)  
 **Attendance:** Xinyu Yang, Zhongwei Zhang, Jianing Liu, Dongkai Wang, Hongyue Yu, Yam Lau, Yuxi Liu
