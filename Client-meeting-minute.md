@@ -19,6 +19,9 @@
 - [Sprint 5](#sprint-5)
   - [Week 1](#sprint-5-week-1)
   - [Week 2](#sprint-5-week-2)
+- [Sprint 6](#sprint-6)
+  - [Week 1](#sprint-6-week-1)
+  - [Week 2](#sprint-6-week-2)
 
 <a id="sprint-1"></a>
 ## Sprint 1
@@ -590,3 +593,82 @@ Prepare a **Next-Semester Optimisation Plan**:
 | **UX Improvement:** Implement subtitle speed control and bridge instruction gaps. | Project Team | Sprint 5 |
 | **Project Documentation:** Draft the comprehensive project document based on templates. | Project Team | April 30 |
 
+<a id="sprint-6-week-1"></a>
+### Sprint 6-Week 1
+
+**Location:** HIVE (ANU)  
+**Attendance:** Stakeholders (Ash, Chris), Project Team
+
+## What Results Has Our Team Delivered
+
+### 1. Multimedia & Cinematic Refinement
+- **Video Content Redo:** Successfully re-rendered and updated key video segments to improve visual clarity and narrative impact within the cave experience.
+- **Visual Consistency:** Ensured that the newly integrated video content matches the lighting and environmental aesthetic of the 3D cave model.
+
+### 2. Platform Migration
+- **Mobile Porting:** Initiated the comprehensive migration of project logic from the desktop environment to mobile platforms.
+- **Performance Verification:** Verified that the core 3D assets and optimized shaders are functional on mobile web browsers (WebGL).
+
+## Feedback from the Client (Ash, Chris)
+- The stakeholders are pleased with the quality of the updated video content and the team's progress in adapting the experience for mobile accessibility.
+- Confirmation was provided that all finalized historical scripts and textual assets will be delivered to the team by April 30.
+
+## Agenda
+**Asset Finalization and Technical Transition:**
+- Finalize the delivery timeline for all textual content (Boat tour, Dialogue, Murals).
+- Review the technical requirements for touch-based navigation vs. traditional mouse/keyboard controls.
+
+## Discussion Points
+- **Content Deadline:** Both the team and stakeholders agreed that April 30 is the definitive cutoff date for all narrative and textual assets to ensure integration before the final delivery.
+- **Mobile Immersion:** Strategies to maintain high immersion on mobile devices, focusing on UI visibility and loading speeds.
+
+## Action Items
+
+| Action | Responsible | Due Date |
+| :--- | :--- | :--- |
+| **Content Scripts:** Provide finalized text for boat tour, murals, and NPC dialogue. | Stakeholders (Ash, Chris) | April 30 |
+| **Mobile UI Mapping:** Develop the initial layout for touch-screen navigation prompts. | Project Team | Week 2 |
+| **Optimization Check:** Perform initial stress tests on mobile browsers for the new video assets. | Project Team | Week 2 |
+
+---
+
+<a id="sprint-6-week-2"></a>
+### Sprint 6-Week 2
+
+**Location:** HIVE (ANU)  
+**Attendance:** Stakeholders (Ash, Chris), Project Team
+
+## What Results Has Our Team Delivered
+
+### 1. Content Integration and Audio Enrichment
+- **Text Implementation:** Successfully integrated all finalized historical scripts provided by Chris into the Unity UI system, replacing all placeholder content.
+- **Voiceover Integration:** Added and synchronized professional-grade voiceovers for the video content to enhance storytelling and educational value.
+
+### 2. Mobile Navigation and Control Optimization
+- **Virtual Joystick System:** Implemented a virtual joystick for mobile devices, allowing users to navigate the 3D environment smoothly via touch screens.
+- **Logic Calibration:** Optimized the movement physics to ensure fluid navigation on mobile platforms, preventing "jitter" or collision errors.
+
+### 3. User Guidance and Experience (UX)
+- **Interactive Prompts:** Added comprehensive on-screen guidance and "hint" logic to help users understand how to trigger the lighting ritual and follow the NPC guide.
+- **Flow Optimization:** Improved the transition logic between the boat arrival and cave entry to prevent user confusion.
+
+## Feedback from the Client (Ash, Chris)
+- The stakeholders expressed high satisfaction with the "fluidity" of the mobile joystick controls.
+- The voiceover integration was praised for adding significant depth to the historical narrative.
+
+## Agenda
+**Final Refinement and Deployment Readiness:**
+- Conduct cross-platform verification of audio-visual synchronization.
+- Perform a final "Bug Scrub" on the mobile navigation logic across different smartphone models.
+
+## Discussion Points
+- **Frictionless Navigation:** Identifying potential areas where a first-time user might feel "lost" and addressing them with supplementary UI cues.
+- **Audio Balancing:** Ensuring that the voiceovers and background ambient sounds are correctly balanced for mobile speakers.
+
+## Action Items
+
+| Action | Responsible | Due Date |
+| :--- | :--- | :--- |
+| **Final Bug Scrub:** Identify and resolve any minor UI clipping or interaction logic errors. | Project Team | Week 3 |
+| **Deployment Manual:** Draft a step-by-step guide for stakeholders regarding project hosting. | Project Team | April 30 |
+| **Technical Truth Document:** Finalize the comprehensive project documentation for handover. | Project Team | April 30 |
