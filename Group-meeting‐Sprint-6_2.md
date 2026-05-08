@@ -1,4 +1,3 @@
-# Sprint 6 – Week 2: Content Integration & Multi-Platform Delivery
 
 **Date:** May-01, 2026  
 **Location:** HIVE (ANU)  
