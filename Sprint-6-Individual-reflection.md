@@ -58,3 +58,5 @@ For the prompt system, I would consider building a more data-driven solution, wh
 In this sprint, I modified the node.js supported website to its final verssion which hold the function of loading introduction page, video and Unity WebGL build, while reduce the unnecessary function such as glb preview. I also finished the website documentation containing content like how to deploy the website from delivered zip file, and how to update the assets inside the web.
 ## what could have gone better
 Due to budget limitation, we don't have the plan to deploy our website on a cloud server, which means our website may only run in a local web environment. 
+## what I could try differently next time
+If time and budget permits, I may try to learn how to apply for a cloud server and upload our website to it, so people connecting with different WiFi in different remote place could all have access to the website.
