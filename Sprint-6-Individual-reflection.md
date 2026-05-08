@@ -67,8 +67,9 @@ Due to budget limitation, we don't have the plan to deploy our website on a clou
 
 If time and budget permits, I may try to learn how to apply for a cloud server and upload our website to it, so people connecting with different WiFi in different remote place could all have access to the website.
 
-### Hongyue Yu
-## what went well
+## Hongyue Yu
+### What went well
+
 I modify the island scene by adjusting the assigment of environment, the path points and the dialog. I generate a human voice in the content of new version background information about FelsCave by AI. Now the introduction is a boat journey with a aside describing.
 
 ###Dongkai Wang
