@@ -53,16 +53,17 @@ I would also create reusable UI layout rules and test them on multiple common re
 
 For the prompt system, I would consider building a more data-driven solution, where input prompts are automatically generated from the current control scheme and binding data. This would reduce manual maintenance and make the system more reliable when supporting multiple devices.
 
-### Yuxi Liu
-## what went well
+## Yuxi Liu
+
+### what went well
 
 In this sprint, I modified the node.js supported website to its final verssion which hold the function of loading introduction page, video and Unity WebGL build, while reduce the unnecessary function such as glb preview. I also finished the website documentation containing content like how to deploy the website from delivered zip file, and how to update the assets inside the web.
 
-## what could have gone better
+### what could have gone better
 
 Due to budget limitation, we don't have the plan to deploy our website on a cloud server, which means our website may only run in a local web environment. 
 
-## what I could try differently next time
+### what I could try differently next time
 
 If time and budget permits, I may try to learn how to apply for a cloud server and upload our website to it, so people connecting with different WiFi in different remote place could all have access to the website.
 
